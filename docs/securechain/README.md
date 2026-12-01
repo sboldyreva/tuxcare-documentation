@@ -78,9 +78,14 @@ TuxCare provides technical support according to the standard [support policy](ht
 
 It delivers 24/7/365 access to TuxCare's support team through the [TuxCare Support Portal](https://tuxcare.com/support-portal/) and to TuxCare's online knowledge base.
 
+## What's Next?
+
 <WhatsNext hide-title>
 
+* ![](/images/TuxCare_color_icon.webp) [SecureChain Portal and CLI](/securechain/cli/) — What the portal and the CLI do, and where their documentation is
+* ![](/images/bolt.webp) [SecureChain user guide](https://sc.tuxcare.cloud/guide) — The complete documentation of the portal and the CLI
 * ![](/images/eye.webp) [CVE Tracker](https://tuxcare.com/cve-tracker/) — Track vulnerability fixes and updates
+* ![](/images/shield-alert.webp) [VEX feed](https://security.tuxcare.com/vex/cyclonedx/) — Vulnerability Exploitability eXchange feed
 
 </WhatsNext>
 
