@@ -4,8 +4,6 @@ The TuxCare services automate, simplify, and enhance Linux operations, giving or
 
 TuxCare’s SecureChain, Endless Lifecycle Support and KernelCare keep your open-source stack secure for as long as you run it.
 
-## TuxCare Services
-
 * **[TuxCare Live Patching Services](/live-patching-services/)**
 
   Linux kernels, libraries, databases, virtualizations, and IoT devices receive automated security patches applied with zero downtime.
