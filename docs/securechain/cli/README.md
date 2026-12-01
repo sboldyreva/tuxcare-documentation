@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD029 MD024 MD036 MD033 -->
 
-# SecureChain Portal and CLI
+# TuxCare Pulse and the tuxcarectl CLI
 
 :::tip Documentation
 The complete documentation of the portal and the CLI — getting started, every page and command, CI setup, administration — is the **[TuxCare Pulse user guide](https://sc.tuxcare.cloud/guide)**. It is maintained together with the product and is the source of truth. This page is a short overview.
