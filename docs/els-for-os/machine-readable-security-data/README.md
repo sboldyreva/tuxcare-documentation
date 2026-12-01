@@ -134,7 +134,9 @@ TuxCare publishes the following CSAF files at [security.tuxcare.com](https://sec
 * CSAF Vulnerability Exploitability eXchange (VEX) files – VEX documents, indexed by CVE, are available in CSAF 2.0 format, including past CVEs.
 * CSAF Security Advisory files – advisories are published in CSAF 2.0 format and indexed by Security Advisory.
 
-`provider-metadata.json` contains information for tools and users about where and how to retrieve CSAF advisories published by TuxCare. It is available at [csaf.data.security.tuxcare.com](https://csaf.data.security.tuxcare.com/).
+`provider-metadata.json` contains information for tools and users about where and how to retrieve CSAF advisories published by TuxCare. It is available at:
+* [csaf.data.security.tuxcare.com](https://csaf.data.security.tuxcare.com/)
+* [security.tuxcare.com/csaf/v2/provider-metadata.json](https://security.tuxcare.com/csaf/v2/provider-metadata.json) — canonical URL
 
 ## RSS Release Feeds
 
