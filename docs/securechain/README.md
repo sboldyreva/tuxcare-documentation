@@ -84,7 +84,6 @@ It delivers 24/7/365 access to TuxCare's support team through the [TuxCare Suppo
 
 * ![](/images/book-alt.webp) [TuxCare Pulse and the tuxcarectl CLI](/securechain/cli/) — The portal and the CLI you use with SecureChain
 * ![](/images/eye.webp) [CVE Tracker](https://tuxcare.com/cve-tracker/) — Track vulnerability fixes and updates
-* ![](/images/shield-alert.webp) [VEX feed](https://security.tuxcare.com/vex/cyclonedx/) — Vulnerability Exploitability eXchange feed
 
 </WhatsNext>
 
