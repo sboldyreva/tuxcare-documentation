@@ -12,7 +12,7 @@ SecureChain has two tools you work with. The **portal** is **TuxCare Pulse**, th
 
 ## The Portal
 
-Your workspace in the portal — for example `acme.sc.tuxcare.cloud` — keeps the dependencies of every repository and image you send, compares them with the advisory data, and keeps the result current. Nobody outside the workspace sees its repositories, scans or findings.
+Your workspace in the portal — for example `name.sc.tuxcare.cloud` — keeps the dependencies of every repository and image you send, compares them with the advisory data, and keeps the result current. Nobody outside the workspace sees its repositories, scans or findings.
 
 * **What do we ship?** Every scan is kept, so the dependencies of every repository, branch and image are in one place.
 * **What is vulnerable now?** The matching runs in the portal. When a new advisory comes out, the portal checks the stored scans of each monitored branch again, and of each image, host and release — you learn about a new vulnerability without a new build.
@@ -27,7 +27,7 @@ Guide: **[Use the portal](https://sc.tuxcare.cloud/guide/repositories)**.
 
 `tuxcarectl` is one binary for Linux, macOS and Windows (x86-64 and ARM64) that runs on a developer machine and in a CI job. It reads the lockfiles of a project and sends the package list to your workspace — never the source code, file contents or environment variables. In CI it can fail a build on a high finding, or fail a pull request only on the findings that it adds.
 
-`tuxcarectl harden` moves a project to the TuxCare builds: the same versions you use now, with the security fixes added, and an override where the package is a transitive dependency. `tuxcarectl unharden` puts back each line that `init`, `harden` and `update` changed. `harden`, `update`, `init`, `unharden` and `fix` take `--dry-run`: they print the change and write nothing.
+`tuxcarectl harden` moves a project to the TuxCare builds: the same versions you use now, with the security fixes added, and an override where the package is a transitive dependency. `tuxcarectl unharden` puts back each line that `init`, `harden` and `update` changed. Every writing command has `--dry-run`.
 
 `securechain` is the old name of the CLI, and it still works. Every package installs both commands, with `securechain` as a hard link to `tuxcarectl`. The new names — `tuxcarectl`, the `TUXCARE_` environment variables and `.tuxcare.yaml` — need CLI 0.1.93 or later.
 
