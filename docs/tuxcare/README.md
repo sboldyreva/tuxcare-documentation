@@ -2,25 +2,25 @@
 
 The TuxCare services automate, simplify, and enhance Linux operations, giving organizations more flexibility in managing Linux distro choices and versions, significant maintenance cost reductions, and greatly enhanced security and compliance postures.
 
-TuxCare, which is an expansion of CloudLinux's KernelCare and Endless Lifecycle Support brands, helps organizations take care of support, maintenance, and security for Enterprise Linux systems.
+TuxCare's KernelCare and Endless Lifecycle Support brands help organizations take care of support, maintenance, and security for Enterprise Linux systems.
 
 ## TuxCare Services
 
 * **[TuxCare Live Patching Services](/live-patching-services/)**
 
-  Use it when you need Linux kernels, libraries, databases, virtualizations, and IoT devices to receive automated security patches applied with zero downtime.
+  Linux kernels, libraries, databases, virtualizations, and IoT devices receive automated security patches applied with zero downtime.
 
 * **[TuxCare Endless Lifecycle Support (ELS)](/endless-lifecycle-support/)**
 
-  Use it when an operating system, runtime, library, or application you depend on has reached End of Life (EOL) and you are not ready to migrate: ELS keeps it patched, so you can move to a newer version at your own pace.
+  Operating systems, runtimes, libraries, and applications that have reached End of Life (EOL) keep receiving security patches, so migration to a newer version can proceed on the organization's own schedule.
 
 * **[SecureChain for Open Source](/securechain/)**
 
-  Use it when you want verified, signed, continuously patched open-source packages from a trusted, TuxCare-managed registry — drop-in replacements that extend protection beyond upstream end of life.
+  Verified, signed, continuously patched open-source packages are delivered from a trusted, TuxCare-managed registry as drop-in replacements that extend protection beyond upstream end of life.
 
 * **[TuxCare Enterprise Support](/enterprise-support-for-almalinux/)**
 
-  Use it when you run AlmaLinux or Rocky Linux and need a TuxCare-vetted repository of updates with 16 years of support coverage, an extended lifecycle with FIPS-compliant security patches for select minor versions, and pay-as-you-go hourly support bundles instead of costly upfront support package fees.
+  AlmaLinux and Rocky Linux deployments are covered by a TuxCare-vetted repository of updates with 16 years of support coverage, an extended lifecycle with FIPS-compliant security patches for select minor versions, and pay-as-you-go hourly support bundles instead of costly upfront support package fees.
 
 ## FIPS Deployments
 
