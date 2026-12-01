@@ -20,7 +20,7 @@ TuxCare’s SecureChain, Endless Lifecycle Support and KernelCare keep your open
 
 * **[TuxCare Enterprise Support](/enterprise-support-for-almalinux/)**
 
-  AlmaLinux and Rocky Linux deployments are covered by a TuxCare-vetted repository of updates with 16 years of support coverage, an extended lifecycle with FIPS-compliant security patches for select minor versions, and pay-as-you-go hourly support bundles instead of costly upfront support package fees.
+  A TuxCare-vetted repository of AlmaLinux and Rocky Linux updates provides 16 years of support coverage, with an extended lifecycle that adds FIPS-compliant security patches for select minor versions. Support is available as pay-as-you-go hourly bundles, instead of costly upfront support package fees.
 
 ## FIPS Deployments
 
