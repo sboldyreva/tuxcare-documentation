@@ -2,7 +2,7 @@
 
 The TuxCare services automate, simplify, and enhance Linux operations, giving organizations more flexibility in managing Linux distro choices and versions, significant maintenance cost reductions, and greatly enhanced security and compliance postures.
 
-TuxCare’s SecureChain, Endless Lifecycle Support and KernelCare keep your open source stack secure for as long as you run it.
+TuxCare’s SecureChain, Endless Lifecycle Support and KernelCare keep your open-source stack secure for as long as you run it.
 
 ## TuxCare Services
 
