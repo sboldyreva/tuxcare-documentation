@@ -6,7 +6,10 @@ Endless Lifecycle Support (ELS) for Angular from TuxCare provides security fixes
 
 Angular versions from 4 to 19 are supported.
 
-The packages covered for each version are listed in the `package.json` snippets under [Installation](#installation). For the full list of components covered by ELS, see the [CVE Tracker](https://tuxcare.com/cve-tracker/technologies/?package=angular&ecosystem=javascript).
+To see which packages are covered:
+
+* **For a single Angular version** — open the `package.json` snippet for that version under [Installation](#installation).
+* **For every component covered by ELS** — see the [CVE Tracker](https://tuxcare.com/cve-tracker/technologies/?package=angular&ecosystem=javascript).
 
 ## Installation
 
@@ -568,7 +571,7 @@ Follow the [SecureChain installation instructions](https://sc.tuxcare.cloud/guid
         "@angular/core": "npm:@els-angular/angular-core@>=9.1.13-tuxcare.1",
         "@angular/forms": "npm:@els-angular/angular-forms@>=9.1.13-tuxcare.1",
         "@angular/platform-browser": "npm:@els-angular/angular-platform-browser@>=9.1.13-tuxcare.1",
-        "@angular/platform-browser-dynamic": "npm:@els-angular/angular-platform-browser-dynamic@>=9.1.13-tuxcare.1",
+        "@angular/platform-browser-dynamic": "9.1.13",
         "@angular/router": "npm:@els-angular/angular-router@>=9.1.13-tuxcare.1"
       },
       "devDependencies": {
@@ -584,7 +587,6 @@ Follow the [SecureChain installation instructions](https://sc.tuxcare.cloud/guid
         "@angular/core": "npm:@els-angular/angular-core@>=9.1.13-tuxcare.1",
         "@angular/forms": "npm:@els-angular/angular-forms@>=9.1.13-tuxcare.1",
         "@angular/platform-browser": "npm:@els-angular/angular-platform-browser@>=9.1.13-tuxcare.1",
-        "@angular/platform-browser-dynamic": "npm:@els-angular/angular-platform-browser-dynamic@>=9.1.13-tuxcare.1",
         "@angular/router": "npm:@els-angular/angular-router@>=9.1.13-tuxcare.1",
         "ansi-html@0.0.7": "npm:@els-angular/ansi-html@>=0.0.7-tuxcare.1",
         "braces@2.3.2": "npm:@els-angular/braces@>=2.3.2-tuxcare.1",
