@@ -1887,8 +1887,7 @@ Example logrotate config:
 ## Nagios & Zabbix support
 
 KernelCare.ePortal since version 1.2 supports server monitoring similar to
-[Nagios](/kc-agent-monitoring/#nagios-plugin)
-& [Zabbix](/kc-agent-monitoring/#zabbix-template) monitoring.
+Nagios & Zabbix monitoring.
 
 You can curl the API directly to receive the information:
 
