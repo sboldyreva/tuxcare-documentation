@@ -2,6 +2,10 @@
 
 # SecureChain for Open Source Software
 
+:::tip Set up SecureChain
+Install the `tuxcarectl` CLI, sign in and scan your first project with the **[TuxCare Pulse quickstart](https://sc.tuxcare.cloud/guide/start)**. For what the portal and the CLI do, see [TuxCare Pulse and the tuxcarectl CLI](/securechain/cli/).
+:::
+
 <SecureChainEcosystemSelector />
 
 ## What SecureChain Covers
@@ -9,6 +13,8 @@
 * Verified, signed builds from trusted sources
 * Coverage that continues after upstream end of life
 * A single registry your developers and CI already know how to talk to
+
+**[Connect the registry](https://sc.tuxcare.cloud/guide/registry)** — use the TuxCare registry directly, or mirror it in JFrog Artifactory or Sonatype Nexus Repository.
 
 ## Vulnerability Coverage and Target Response Times
 
@@ -18,20 +24,22 @@ Aligning with many industry standards and regulatory requirements, TuxCare deliv
 
 * **Vulnerability coverage.** TuxCare provides security patches for critical (CVSS 9.0+), high (CVSS 7.0–8.9), medium (CVSS 4.0–6.9), and low (CVSS below 4.0) vulnerabilities. TuxCare reserves the right to offer a mitigation strategy as an alternative to a direct code fix.
 
-* **Response time.** Target response times depend on where a package sits in its lifecycle — whether upstream is still releasing fixes, or TuxCare is maintaining the package after upstream activity has stopped. TuxCare will make commercially reasonable efforts to adhere to the following guidelines:
+* **Response time.** Target response times depend on the support stage a package version sits in. TuxCare will make commercially reasonable efforts to adhere to the following guidelines.
 
-| Severity | Maintenance *(from upstream fix)* | Sustained *(from CVE publication)* | Endless Lifecycle Support *(from CVE publication)* |
+Each minor version of a package — `1.2.x`, for example — sits in one of three support stages. A stage is not decided by how long ago upstream released: it changes on events.
+
+* **Maintenance** — the default stage. Upstream is releasing and fixing CVEs, and TuxCare rebuilds from source. The response-time clock starts when the upstream fix is published.
+* **Sustained** — TuxCare patches the version itself, because upstream has not. A version enters Sustained when upstream misses a CVE fix window, when a CVE announced in the release notes is still unfixed, or after 9 months with no upstream activity on that version. The response-time clock starts at CVE publication, once the CVE carries enough technical detail to reproduce the issue.
+* **Endless Lifecycle Support (ELS)** — a version enters ELS after 3 full months in Sustained with no upstream return, or on a formal upstream end-of-life date that was announced more than 3 months in advance.
+
+Where two stages look like they apply at once, the event decides. A version with no upstream release for 120 days is still in Maintenance if nothing is left unfixed upstream — silence alone moves a version to Sustained only at 9 months. If a CVE is unfixed upstream, that CVE has already moved the version to Sustained, and the countdown to ELS runs from the day Sustained began, not from day 120.
+
+| Severity | Maintenance *(from upstream fix)* | Sustained *(from CVE publication)* | Endless Lifecycle Support |
 | :-- | :-: | :-: | :-: |
 | Critical (CVSS 9.0+) | 7 days | 14 days | 14 days |
 | High (CVSS 7.0–8.9) | 14 days | 14 days | 14 days |
 | Medium (CVSS 4.0–6.9) | 30 days | 60 days | 60 days |
 | Low (CVSS below 4.0) | 60 days | 90 days | 90 days |
-
-These cycles reflect the stages of a package's support lifecycle:
-
-* **Maintenance** — upstream is actively releasing fixes (an upstream release within the last 180 days). Response times start from the upstream fix.
-* **Sustained** — once there have been 90 days with no upstream release, TuxCare maintains the package directly. Response times start from CVE publication.
-* **Endless Lifecycle Support (ELS)** — from day 181 of no upstream release onward, TuxCare provides continued patching under ELS. Response times start from CVE publication.
 
 ## Incident Reporting and Response Timeframe
 
