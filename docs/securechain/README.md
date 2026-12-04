@@ -26,23 +26,18 @@ Aligning with many industry standards and regulatory requirements, TuxCare deliv
 
 * **Response time.** Target response times depend on the support stage a package version sits in. TuxCare will make commercially reasonable efforts to adhere to the following guidelines.
 
-Each minor version of a package sits in one of three support stages:
+Each minor version of a package sits in one of three support stages. A version changes stage on an event, not after a set time:
 
 * **Maintenance** — the default stage. Upstream still releases fixes, and TuxCare rebuilds them from source. Response times start from the upstream fix.
-* **Sustained** — upstream has stopped fixing, and TuxCare patches the version itself. Response times start from CVE publication, once the CVE describes the issue in enough detail to reproduce it.
-* **Endless Lifecycle Support (ELS)** — TuxCare keeps patching a version that upstream has left behind.
+* **Sustained** — upstream has stopped fixing, and TuxCare patches the version itself. A version enters this stage when upstream misses a CVE fix window, leaves a CVE from its own release notes unfixed, or goes 9 months without activity on that version. Response times start from CVE publication, once the CVE describes the issue in enough detail to reproduce it.
+* **Endless Lifecycle Support (ELS)** — TuxCare keeps patching a version that upstream has left behind. A version enters this stage after 3 full months in Sustained with no upstream activity, or on an upstream end-of-life date announced more than 3 months in advance.
 
-A version changes stage on an event, not after a set time:
-
-* **A version enters Sustained** when upstream misses a CVE fix window, leaves a CVE from its own release notes unfixed, or goes 9 months without activity on that version.
-* **A version enters ELS** after 3 full months in Sustained with no upstream activity, or on an upstream end-of-life date announced more than 3 months in advance.
-
-| Severity | Maintenance *(from upstream fix)* | Sustained *(from CVE publication)* | Endless Lifecycle Support |
-| :-- | :-: | :-: | :-: |
-| Critical (CVSS 9.0+) | 7 days | 14 days | 14 days |
-| High (CVSS 7.0–8.9) | 14 days | 14 days | 14 days |
-| Medium (CVSS 4.0–6.9) | 30 days | 60 days | 60 days |
-| Low (CVSS below 4.0) | 60 days | 90 days | 90 days |
+| Severity | Maintenance *(from upstream fix)* | Sustained *(from CVE publication)* |
+| :-- | :-: | :-: |
+| Critical (CVSS 9.0+) | 7 days | 14 days |
+| High (CVSS 7.0–8.9) | 14 days | 14 days |
+| Medium (CVSS 4.0–6.9) | 30 days | 60 days |
+| Low (CVSS below 4.0) | 60 days | 90 days |
 
 ## Incident Reporting and Response Timeframe
 
