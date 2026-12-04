@@ -29,10 +29,13 @@ Aligning with many industry standards and regulatory requirements, TuxCare deliv
 Each minor version of a package sits in one of three support stages:
 
 * **Maintenance** — the default stage. Upstream still releases fixes, and TuxCare rebuilds them from source. Response times start from the upstream fix.
-* **Sustained** — TuxCare patches the version itself. A version enters this stage when upstream misses a CVE fix window, leaves a CVE from its own release notes unfixed, or goes 9 months without activity on that version. Response times start from CVE publication, once the CVE describes the issue in enough detail to reproduce it.
-* **Endless Lifecycle Support (ELS)** — TuxCare keeps patching a version that upstream has left behind. A version enters this stage after 3 full months in Sustained with no upstream return, or on an upstream end-of-life date announced more than 3 months in advance.
+* **Sustained** — upstream has stopped fixing, and TuxCare patches the version itself. Response times start from CVE publication, once the CVE describes the issue in enough detail to reproduce it.
+* **Endless Lifecycle Support (ELS)** — TuxCare keeps patching a version that upstream has left behind.
 
-A version changes stage on an event, not after a set time. Take a version with no upstream release for 120 days. If upstream has fixed every CVE, the version stays in Maintenance; only 9 months of silence moves it to Sustained. If one CVE is still unfixed, the version is already in Sustained, and its three months there count from the day it entered.
+A version changes stage on an event, not after a set time:
+
+* **A version enters Sustained** when upstream misses a CVE fix window, leaves a CVE from its own release notes unfixed, or goes 9 months without activity on that version.
+* **A version enters ELS** after 3 full months in Sustained with no upstream activity, or on an upstream end-of-life date announced more than 3 months in advance.
 
 | Severity | Maintenance *(from upstream fix)* | Sustained *(from CVE publication)* | Endless Lifecycle Support |
 | :-- | :-: | :-: | :-: |
