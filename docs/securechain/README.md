@@ -32,7 +32,7 @@ Each minor version of a package sits in one of three support stages:
 * **Sustained** — TuxCare patches the version itself. A version enters this stage when upstream misses a CVE fix window, leaves a CVE from its own release notes unfixed, or goes 9 months without activity on that version. Response times start from CVE publication, once the CVE describes the issue in enough detail to reproduce it.
 * **Endless Lifecycle Support (ELS)** — TuxCare keeps patching a version that upstream has left behind. A version enters this stage after 3 full months in Sustained with no upstream return, or on an upstream end-of-life date announced more than 3 months in advance.
 
-What moves a version between stages is an event, not elapsed time. A version with no upstream release for 120 days is still in Maintenance as long as upstream has fixed every CVE: silence on its own moves a version to Sustained only at 9 months. A single unfixed CVE moves it to Sustained at once, and the three months that lead to ELS count from that day.
+A version changes stage on an event, not after a set time. Take a version with no upstream release for 120 days. If upstream has fixed every CVE, the version stays in Maintenance; only 9 months of silence moves it to Sustained. If one CVE is still unfixed, the version is already in Sustained, and its three months there count from the day it entered.
 
 | Severity | Maintenance *(from upstream fix)* | Sustained *(from CVE publication)* | Endless Lifecycle Support |
 | :-- | :-: | :-: | :-: |
