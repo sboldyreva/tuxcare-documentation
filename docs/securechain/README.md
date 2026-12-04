@@ -14,7 +14,7 @@ Install the `tuxcarectl` CLI, sign in and scan your first project with the **[Tu
 * Coverage that continues after upstream end of life
 * A single registry your developers and CI already know how to talk to
 
-**[Connect the registry](https://sc.tuxcare.cloud/guide/registry)** — use the TuxCare registry directly, or mirror it in JFrog Artifactory or Sonatype Nexus Repository.
+**[Connect the registry](https://sc.tuxcare.cloud/guide/registry)** — point the CLI and your CI jobs at the TuxCare registry. If your company installs packages only through its own repository manager, mirror the registry in JFrog Artifactory or Sonatype Nexus Repository instead.
 
 ## Vulnerability Coverage and Target Response Times
 
@@ -26,13 +26,13 @@ Aligning with many industry standards and regulatory requirements, TuxCare deliv
 
 * **Response time.** Target response times depend on the support stage a package version sits in. TuxCare will make commercially reasonable efforts to adhere to the following guidelines.
 
-Each minor version of a package — `1.2.x`, for example — sits in one of three support stages. A stage is not decided by how long ago upstream released: it changes on events.
+Each minor version of a package sits in one of three support stages:
 
-* **Maintenance** — the default stage. Upstream is releasing and fixing CVEs, and TuxCare rebuilds from source. The response-time clock starts when the upstream fix is published.
-* **Sustained** — TuxCare patches the version itself, because upstream has not. A version enters Sustained when upstream misses a CVE fix window, when a CVE announced in the release notes is still unfixed, or after 9 months with no upstream activity on that version. The response-time clock starts at CVE publication, once the CVE carries enough technical detail to reproduce the issue.
-* **Endless Lifecycle Support (ELS)** — a version enters ELS after 3 full months in Sustained with no upstream return, or on a formal upstream end-of-life date that was announced more than 3 months in advance.
+* **Maintenance** — the default stage. Upstream still releases fixes, and TuxCare rebuilds them from source. The clock starts when upstream publishes its fix.
+* **Sustained** — TuxCare patches the version itself. A version enters this stage when upstream misses a CVE fix window, leaves a CVE from its own release notes unfixed, or goes 9 months without activity on that version. The clock starts at CVE publication, once the CVE describes the issue in enough detail to reproduce it.
+* **Endless Lifecycle Support (ELS)** — TuxCare keeps patching a version that upstream has left behind. A version enters this stage after 3 full months in Sustained with no upstream return, or on an upstream end-of-life date announced more than 3 months in advance.
 
-Where two stages look like they apply at once, the event decides. A version with no upstream release for 120 days is still in Maintenance if nothing is left unfixed upstream — silence alone moves a version to Sustained only at 9 months. If a CVE is unfixed upstream, that CVE has already moved the version to Sustained, and the countdown to ELS runs from the day Sustained began, not from day 120.
+A stage follows events, not the calendar. After 120 days with no upstream release, a version with nothing left unfixed is still in Maintenance, because silence alone moves a version to Sustained only at 9 months. If a CVE is unfixed upstream, that CVE has already moved the version to Sustained, and its countdown to ELS runs from that day.
 
 | Severity | Maintenance *(from upstream fix)* | Sustained *(from CVE publication)* | Endless Lifecycle Support |
 | :-- | :-: | :-: | :-: |
