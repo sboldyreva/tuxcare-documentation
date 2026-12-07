@@ -6,6 +6,50 @@
 
 <ContactSales text="Need a runtime or version not listed? Contact sales@tuxcare.com for more information." />
 
+## Network requirements
+
+ELS for Runtimes installs and updates over HTTPS on TCP port 443. If your servers sit behind a restrictive firewall or an egress proxy, allow the hosts listed below for the products you use. Each channel also uses a content delivery network (CDN): the repository host redirects package and metadata downloads to it, so allowing only the hosts that appear in the installation commands is not enough and the installation fails.
+
+### ELS for PHP, Python, Node.js, and Ruby on Linux
+
+| Host | Purpose |
+|------|---------|
+| `cln.cloudlinux.com` | Server registration and deregistration |
+| `repo.alt.tuxcare.com` | Installer script, release packages, repository metadata and packages |
+| `repo.alt.tuxcare.bunny.cl-mirror.net` | CDN. `repo.alt.tuxcare.com` redirects repository metadata and package downloads to this host |
+
+These three hosts cover the RPM, DEB, and APK repositories alike — no branch needs a destination of its own.
+
+No separate destination is required for the TuxCare signing key: it ships in the `alt-common-release` package and is read from a local file. TCP port 80 is not required either — on `repo.alt.tuxcare.com` it only redirects to HTTPS.
+
+### ELS for PHP on Windows and ELS for .NET
+
+| Host | Purpose |
+|------|---------|
+| `cln.cloudlinux.com` | Server registration and deregistration |
+| `windows.tuxcare.com` | TuxCare Installer, PowerShell script, and the tokenized download URL |
+| `windows.tuxcare.bunny.cl-mirror.net` | CDN. `.exe`, `.msi`, `.zip`, and `.nupkg` downloads redirect to this host |
+
+### ELS for OpenJDK
+
+| Host | Purpose |
+|------|---------|
+| `cln.cloudlinux.com` | Server registration and deregistration |
+| `repo.tuxcare.com` | Installer script, repository metadata and packages, and the Windows builds |
+| `repo.tuxcare.bunny.cl-mirror.net` | CDN. `repo.tuxcare.com` redirects repository metadata and RPM and DEB package downloads to this host |
+
+The Windows builds are served directly from `repo.tuxcare.com` and do not use the CDN.
+
+### Allow by hostname, not by IP address
+
+Write firewall and proxy rules against the hostnames above. The addresses behind them change without notice: `repo.alt.tuxcare.com` and `repo.tuxcare.com` resolve to TuxCare mirrors with a 30-second TTL, mirrors are retired and replaced over time, and the addresses behind the CDN are anycast. Rules pinned to IP addresses break silently when any of this changes.
+
+For the same reason, treat the CDN hostnames as current rather than permanent — TuxCare may change them. This page is the reference; check it before an audit or a firewall review, and after any installation that fails to reach the repository.
+
+:::tip
+If your license is bound to an IP address rather than issued as a license key, and the server has IPv6 connectivity, requests are redirected to a regional `ipv4.repo.tuxcare.<region>.cl-mirror.net` host, which must be allowed as well. Installing with a license key avoids this redirect.
+:::
+
 ## Vulnerability Coverage and Target Response Times
 
 TuxCare employs the Common Vulnerability Scoring System (CVSS) to assess the severity of security vulnerabilities. TuxCare's severity rating system integrates both NVD scoring and vendor scoring (when available); when the vendor's score is lower than the NVD score, the NVD score takes priority.
