@@ -208,7 +208,7 @@ watch(activeTab, (newVal) => {
    palette, not a colour: a tinted panel reads as a callout next to .tip /
    .warning blocks, and the blue would rhyme with ELSPrerequisites above it. */
 .table-tabs {
-  background: #fafbfc;
+  background: #fff;
   border: 1px solid #d1d5db;
   border-radius: 10px;
   overflow: hidden;
@@ -216,12 +216,13 @@ watch(activeTab, (newVal) => {
   scroll-margin-top: 4rem;
 }
 
-/* No tinted strip and no divider under the control: the pill row (or the
-   select) carries its own background, so one rectangle is enough to mark the
-   region. Every extra rule here competes with the ELSSteps rail inside. */
+/* The tint sits on the control row only: it marks where the switch is without
+   tinting the content, and its lower edge separates control from content
+   without a rule — one line less to compete with the ELSSteps rail inside. */
 .tab-header {
   display: flex; align-items: center; gap: .55rem; flex-wrap: wrap;
-  padding: .7rem .85rem .1rem;
+  background: #f3f4f6;
+  padding: .55rem .85rem;
 }
 
 .label-text {
@@ -233,7 +234,7 @@ watch(activeTab, (newVal) => {
 }
 
 .tab-content {
-  padding: .6rem .85rem .35rem;
+  padding: .75rem .85rem .35rem;
 }
 
 .tab-content :deep(p:first-child),
@@ -253,6 +254,7 @@ watch(activeTab, (newVal) => {
 }
 
 .tab-content :deep(.table-tabs > .tab-header) {
+  background: transparent;
   padding: 0 0 .15rem;
 }
 
