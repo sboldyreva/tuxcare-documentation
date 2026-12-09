@@ -218,6 +218,7 @@ watch(activeTab, (newVal) => {
    content, so no rule is drawn. */
 .tab-header {
   display: flex; align-items: center; gap: .55rem; flex-wrap: wrap;
+  width: fit-content; max-width: 100%;
   background: #f3f4f6;
   border-radius: 8px;
   padding: .5rem .7rem;
