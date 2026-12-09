@@ -216,11 +216,12 @@ watch(activeTab, (newVal) => {
   scroll-margin-top: 4rem;
 }
 
+/* No tinted strip and no divider under the control: the pill row (or the
+   select) carries its own background, so one rectangle is enough to mark the
+   region. Every extra rule here competes with the ELSSteps rail inside. */
 .tab-header {
   display: flex; align-items: center; gap: .55rem; flex-wrap: wrap;
-  background: #f3f4f6;
-  border-bottom: 1px solid #e1e4e8;
-  padding: .55rem .85rem;
+  padding: .7rem .85rem .1rem;
 }
 
 .label-text {
@@ -232,7 +233,7 @@ watch(activeTab, (newVal) => {
 }
 
 .tab-content {
-  padding: .85rem .85rem .35rem;
+  padding: .6rem .85rem .35rem;
 }
 
 .tab-content :deep(p:first-child),
@@ -252,8 +253,6 @@ watch(activeTab, (newVal) => {
 }
 
 .tab-content :deep(.table-tabs > .tab-header) {
-  background: transparent;
-  border-bottom: 0;
   padding: 0 0 .15rem;
 }
 
@@ -336,6 +335,13 @@ watch(activeTab, (newVal) => {
 .tab-content :deep(.els-steps) {
   margin-top: 0.5rem;
   padding-top: 0;
+}
+
+/* The card's own left edge already groups the steps, so the rail that
+   connects the number badges outside a card is one line too many inside it.
+   The numbers keep the sequence. */
+.tab-content :deep(.els-steps-body ol > li) {
+  border-left-color: transparent;
 }
 
 .tab-content :deep(table) {

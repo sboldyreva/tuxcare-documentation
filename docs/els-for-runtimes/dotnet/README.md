@@ -22,7 +22,7 @@ Endless Lifecycle Support (ELS) for .NET from TuxCare provides security fixes fo
 
 Choose the component that fits your use case. For more details, refer to the [official .NET documentation](https://learn.microsoft.com/en-us/dotnet/fundamentals/). TuxCare applies security patches to .NET for the above OS versions, ensuring continued stability and security even beyond the official end-of-life date.
 
-<TableTabs>
+<TableTabs :labels="{ ASP_NET_Core_Runtime: 'ASP.NET Core Runtime' }">
 
   <template #SDK>
 
