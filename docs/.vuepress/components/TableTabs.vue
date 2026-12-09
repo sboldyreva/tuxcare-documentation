@@ -219,12 +219,12 @@ watch(activeTab, (newVal) => {
   display: flex; align-items: center; gap: .55rem; flex-wrap: wrap;
   background: #f6f8fa;
   border-bottom: 1px solid #e4e8ed;
-  padding: .5rem .85rem;
+  padding: .55rem .85rem;
 }
 
 .label-text {
-  color: #5c6a7a;
-  font-size: .75rem;
+  color: #314659;
+  font-size: .8rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: .04em;
@@ -262,10 +262,10 @@ watch(activeTab, (newVal) => {
 
 .tab-select {
   appearance: none; -webkit-appearance: none; cursor: pointer;
-  font-size: .85rem; font-weight: 600; color: #163055;
+  font-size: .875rem; font-weight: 600; color: #163055;
   background: #fff url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="8" viewBox="0 0 12 8"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="%23163055" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>')
     no-repeat right .7rem center;
-  padding: .35rem 2.1rem .35rem .65rem;
+  padding: .4rem 2.1rem .4rem .7rem;
   border: 1px solid #c3cad3; border-radius: 6px;
   transition: border-color .15s ease, box-shadow .15s ease;
 }
@@ -295,11 +295,11 @@ watch(activeTab, (newVal) => {
 }
 
 .tab-buttons button {
-  padding: 0.3rem 0.7rem;
+  padding: 0.35rem 0.75rem;
   border: none;
   border-radius: 5px;
   background: transparent;
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: #55606e;
   cursor: pointer;
