@@ -204,11 +204,12 @@ watch(activeTab, (newVal) => {
 
 <style scoped>
 /* The control and the content it switches are one bordered block, so the start
-   and the end of the switchable region are always visible. Neutral on purpose:
-   a tinted panel reads as a callout next to .tip / .warning blocks. */
+   and the end of the switchable region are always visible. Greys from the docs
+   palette, not a colour: a tinted panel reads as a callout next to .tip /
+   .warning blocks, and the blue would rhyme with ELSPrerequisites above it. */
 .table-tabs {
-  background: #fff;
-  border: 1px solid #dde2e8;
+  background: #fafbfc;
+  border: 1px solid #d1d5db;
   border-radius: 10px;
   overflow: hidden;
   margin: 1.25rem 0;
@@ -217,8 +218,8 @@ watch(activeTab, (newVal) => {
 
 .tab-header {
   display: flex; align-items: center; gap: .55rem; flex-wrap: wrap;
-  background: #f6f8fa;
-  border-bottom: 1px solid #e4e8ed;
+  background: #f3f4f6;
+  border-bottom: 1px solid #e1e4e8;
   padding: .55rem .85rem;
 }
 
