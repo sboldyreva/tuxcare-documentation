@@ -332,16 +332,17 @@ watch(activeTab, (newVal) => {
   }
 }
 
+/* The rail stays — long steps need it to stay one sequence. What made the
+   block look fenced was two parallel lines 14 px apart, so the steps get room
+   from the card edge and the rail drops a shade below the border's weight. */
 .tab-content :deep(.els-steps) {
   margin-top: 0.5rem;
   padding-top: 0;
+  margin-left: 0.75rem;
 }
 
-/* The card's own left edge already groups the steps, so the rail that
-   connects the number badges outside a card is one line too many inside it.
-   The numbers keep the sequence. */
 .tab-content :deep(.els-steps-body ol > li) {
-  border-left-color: transparent;
+  border-left-color: #eceff3;
 }
 
 .tab-content :deep(table) {
