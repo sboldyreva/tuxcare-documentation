@@ -203,26 +203,24 @@ watch(activeTab, (newVal) => {
 
 
 <style scoped>
-/* The control and the content it switches are one bordered block, so the start
-   and the end of the switchable region are always visible. Greys from the docs
-   palette, not a colour: a tinted panel reads as a callout next to .tip /
-   .warning blocks, and the blue would rhyme with ELSPrerequisites above it. */
+/* No frame around the region: the switched content sits in the page like any
+   other content, and the only thing that marks it is the band that holds the
+   control. One surface instead of three (card, tint, rule), which is what the
+   docs sites we look at converged on. */
 .table-tabs {
-  background: #fff;
-  border: 1px solid #d1d5db;
-  border-radius: 10px;
-  overflow: hidden;
   margin: 1.25rem 0;
   scroll-margin-top: 4rem;
 }
 
-/* The tint sits on the control row only: it marks where the switch is without
-   tinting the content, and its lower edge separates control from content
-   without a rule — one line less to compete with the ELSSteps rail inside. */
+/* The band is the whole chrome: tinted so it is spotted while scanning, with
+   its own rounded ends so it reads as a control strip and not as a callout
+   running the width of the column. Its lower edge separates it from the
+   content, so no rule is drawn. */
 .tab-header {
   display: flex; align-items: center; gap: .55rem; flex-wrap: wrap;
   background: #f3f4f6;
-  padding: .55rem .85rem;
+  border-radius: 8px;
+  padding: .5rem .7rem;
 }
 
 .label-text {
@@ -233,8 +231,10 @@ watch(activeTab, (newVal) => {
   letter-spacing: .04em;
 }
 
+/* Content lines up with the page's own text column — nothing is indented into
+   a box any more. */
 .tab-content {
-  padding: .75rem .85rem .35rem;
+  padding: .8rem 0 0;
 }
 
 .tab-content :deep(p:first-child),
@@ -245,16 +245,15 @@ watch(activeTab, (newVal) => {
   margin-top: 0;
 }
 
-/* A nested block drops its own frame: the outer card already marks the region,
-   and a second border inside it only adds noise. Its control row is enough. */
+/* A nested block does not repeat the band: one tinted strip per region, and
+   the inner control sits plainly under it. */
 .tab-content :deep(.table-tabs) {
-  border: 0;
-  border-radius: 0;
   margin: 0;
 }
 
 .tab-content :deep(.table-tabs > .tab-header) {
   background: transparent;
+  border-radius: 0;
   padding: 0 0 .15rem;
 }
 
@@ -334,17 +333,11 @@ watch(activeTab, (newVal) => {
   }
 }
 
-/* The rail stays — long steps need it to stay one sequence. What made the
-   block look fenced was two parallel lines 14 px apart, so the steps get room
-   from the card edge and the rail drops a shade below the border's weight. */
+/* With the frame gone the rail is the only line left, so it goes back to the
+   weight it has everywhere else on the site — nothing to compete with. */
 .tab-content :deep(.els-steps) {
   margin-top: 0.5rem;
   padding-top: 0;
-  margin-left: 0.75rem;
-}
-
-.tab-content :deep(.els-steps-body ol > li) {
-  border-left-color: #eceff3;
 }
 
 .tab-content :deep(table) {
