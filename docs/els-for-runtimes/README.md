@@ -8,9 +8,9 @@
 
 ## Network requirements
 
-ELS for Runtimes installs and updates over HTTPS on TCP port 443. If your servers sit behind a restrictive firewall, allow the three hosts your product uses. The CDN host is one of them: the repository host redirects package and metadata downloads to it, so allowing only the hosts named in the installation commands is not enough.
+ELS for Runtimes installs and updates over HTTPS on TCP port 443. If your servers sit behind a restrictive firewall, allow the three hosts your product uses, including the CDN host that the repository host redirects downloads to.
 
-<TableTabs label="Choose product: " group="els-runtimes-network" :labels="{ Linux: 'PHP, Python, Node.js, Ruby', Windows: 'PHP on Windows and .NET', OpenJDK: 'OpenJDK' }">
+<TableTabs label="Choose product: " group="els-runtimes-network">
 
 <template #Linux>
 
