@@ -523,7 +523,7 @@ A dash in the Version column means the source tree records no upstream version f
 
 * A valid TuxCare ELS license key — contact [sales@tuxcare.com](mailto:sales@tuxcare.com) to obtain one
 * Root or `sudo` access to the server
-* TCP port 443 open to `cln.cloudlinux.com`, `repo.alt.tuxcare.com`, and `repo.alt.tuxcare.bunny.cl-mirror.net` (CDN). Allow them by hostname, not by IP address — see [Network requirements](/els-for-runtimes/#network-requirements)
+* TCP port 443 open to `cln.cloudlinux.com`, `repo.alt.tuxcare.com`, and `repo.alt.tuxcare.bunny.cl-mirror.net` (CDN). Allow them by hostname, not by IP address — see [Network requirements](/els-for-runtimes/#Linux)
 
 </ELSPrerequisites>
 

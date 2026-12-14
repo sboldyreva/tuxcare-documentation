@@ -8,9 +8,13 @@
 
 ## Network requirements
 
-ELS for Runtimes installs and updates over HTTPS on TCP port 443. If your servers sit behind a restrictive firewall or an egress proxy, allow the hosts listed below for the products you use. Each channel also uses a content delivery network (CDN): the repository host redirects package and metadata downloads to it, so allowing only the hosts that appear in the installation commands is not enough and the installation fails.
+ELS for Runtimes installs and updates over HTTPS on TCP port 443. If your servers sit behind a restrictive firewall or an egress proxy, allow the hosts your product needs — select it below. Each product also uses a content delivery network (CDN): the repository host redirects package and metadata downloads to it, so allowing only the hosts that appear in the installation commands is not enough and the installation fails.
 
-### ELS for PHP, Python, Node.js, and Ruby on Linux
+<TableTabs label="Choose product: " group="els-runtimes-network" :labels="{ Linux: 'PHP, Python, Node.js, Ruby', Windows: 'PHP on Windows and .NET', OpenJDK: 'OpenJDK' }">
+
+<template #Linux>
+
+**ELS for PHP, Python, Node.js, and Ruby on Linux**
 
 | Host | Purpose |
 |------|---------|
@@ -22,7 +26,11 @@ These three hosts cover the RPM, DEB, and APK repositories alike — no branch n
 
 No separate destination is required for the TuxCare signing key: it ships in the `alt-common-release` package and is read from a local file. TCP port 80 is not required either — on `repo.alt.tuxcare.com` it only redirects to HTTPS.
 
-### ELS for PHP on Windows and ELS for .NET
+</template>
+
+<template #Windows>
+
+**ELS for PHP on Windows and ELS for .NET**
 
 | Host | Purpose |
 |------|---------|
@@ -30,7 +38,11 @@ No separate destination is required for the TuxCare signing key: it ships in the
 | `windows.tuxcare.com` | TuxCare Installer, PowerShell script, and the tokenized download URL |
 | `windows.tuxcare.bunny.cl-mirror.net` | CDN. `.exe`, `.msi`, `.zip`, and `.nupkg` downloads redirect to this host |
 
-### ELS for OpenJDK
+</template>
+
+<template #OpenJDK>
+
+**ELS for OpenJDK**
 
 | Host | Purpose |
 |------|---------|
@@ -39,6 +51,10 @@ No separate destination is required for the TuxCare signing key: it ships in the
 | `repo.tuxcare.bunny.cl-mirror.net` | CDN. `repo.tuxcare.com` redirects repository metadata and RPM and DEB package downloads to this host |
 
 The Windows builds are served directly from `repo.tuxcare.com` and do not use the CDN.
+
+</template>
+
+</TableTabs>
 
 ### Allow by hostname, not by IP address
 
