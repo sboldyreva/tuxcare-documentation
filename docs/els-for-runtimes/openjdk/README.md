@@ -26,7 +26,7 @@ Endless Lifecycle Support (ELS) from TuxCare provides security fixes for OpenJDK
 
 * A valid TuxCare ELS license key — contact [sales@tuxcare.com](mailto:sales@tuxcare.com) to obtain one
 * Root or `sudo` access to the server
-* TCP port 443 open to `cln.cloudlinux.com`, `repo.tuxcare.com`, and `repo.tuxcare.bunny.cl-mirror.net` (CDN). Allow them by hostname, not by IP address — see [Network requirements](/els-for-runtimes/#OpenJDK)
+* TCP port 443 open to `cln.cloudlinux.com`, `*.tuxcare.com`, and `*.cl-mirror.net`. Write the rules against these domains, not against IP addresses or individual hostnames — see [Network requirements](/els-for-runtimes/#what-to-allow)
 
 </ELSPrerequisites>
 
@@ -115,7 +115,7 @@ Each release provides three files:
 * A valid TuxCare ELS license key or access to the secure download URL — contact [sales@tuxcare.com](mailto:sales@tuxcare.com) to obtain one
 * A supported Windows version — see [Supported OS and OpenJDK versions](#supported-os-and-openjdk-versions) above
 * Administrator access is required only for a machine-wide installation (step 4b); a single-user installation (step 4a) needs no elevation
-* TCP port 443 open to `repo.tuxcare.com`, which serves the Windows builds directly. Allow it by hostname, not by IP address — see [Network requirements](/els-for-runtimes/#OpenJDK)
+* TCP port 443 open to `*.tuxcare.com`, which serves the Windows builds. Write the rule against the domain, not against an IP address or an individual hostname — see [Network requirements](/els-for-runtimes/#what-to-allow)
 
 </ELSPrerequisites>
 

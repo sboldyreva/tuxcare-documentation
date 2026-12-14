@@ -88,7 +88,7 @@ TuxCare provides additional security support for PHP versions after the end of s
 
 * A valid TuxCare ELS license key — contact [sales@tuxcare.com](mailto:sales@tuxcare.com) to obtain one
 * Root or `sudo` access to the server
-* TCP port 443 open to `cln.cloudlinux.com`, `repo.alt.tuxcare.com`, and `repo.alt.tuxcare.bunny.cl-mirror.net` (CDN). Allow them by hostname, not by IP address — see [Network requirements](/els-for-runtimes/#Linux)
+* TCP port 443 open to `cln.cloudlinux.com`, `*.tuxcare.com`, and `*.cl-mirror.net`. Write the rules against these domains, not against IP addresses or individual hostnames — see [Network requirements](/els-for-runtimes/#what-to-allow)
 * **Amazon Linux 2-specific.** Before installing `alt-php`, make sure `libvpx` is installed. Amazon Linux 2 provides two versions of libvpx: 1.9 (the default) and 1.3. `alt-php` requires 1.3 for compatibility with EL 7 systems like CentOS 7:
 
   ```
@@ -3075,7 +3075,7 @@ TuxCare provides three ways to install ELS PHP on Windows: the **TuxCare Install
 
 * A valid TuxCare ELS license key — contact [sales@tuxcare.com](mailto:sales@tuxcare.com) to obtain one
 * Administrator access to the Windows system
-* TCP port 443 open to `cln.cloudlinux.com`, `windows.tuxcare.com`, and `windows.tuxcare.bunny.cl-mirror.net` (CDN). Allow them by hostname, not by IP address — see [Network requirements](/els-for-runtimes/#Windows)
+* TCP port 443 open to `cln.cloudlinux.com`, `*.tuxcare.com`, and `*.cl-mirror.net`. Write the rules against these domains, not against IP addresses or individual hostnames — see [Network requirements](/els-for-runtimes/#what-to-allow)
 
 </ELSPrerequisites>
 

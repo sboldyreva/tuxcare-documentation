@@ -8,7 +8,25 @@
 
 ## Network requirements
 
-ELS for Runtimes installs and updates over HTTPS on TCP port 443. If your servers sit behind a restrictive firewall or an egress proxy, allow the hosts your product needs — select it below. Each product also uses a content delivery network (CDN): the repository host redirects package and metadata downloads to it, so allowing only the hosts that appear in the installation commands is not enough and the installation fails.
+ELS for Runtimes installs and updates over HTTPS on TCP port 443. If your servers sit behind a restrictive firewall or an egress proxy, allow the destinations below.
+
+Every product also downloads through a content delivery network (CDN): the repository host redirects package and metadata downloads to it. Allowing only the hosts that appear in the installation commands is not enough — the installation fails partway through.
+
+### What to allow
+
+Write the rules against these three domains:
+
+* `cln.cloudlinux.com` — a single host, for server registration and deregistration
+* `*.tuxcare.com` — repository, installer, and download hosts
+* `*.cl-mirror.net` — the CDN and mirror hosts the above redirect to
+
+Do not write the rules against IP addresses. The addresses behind these names change without notice: the repository hosts resolve to TuxCare mirrors with a 30-second TTL, mirrors are retired and replaced, and the CDN addresses are anycast. In November 2026 several customers lost repository access after mirror nodes were retired, because their firewall rules named IP addresses rather than hostnames.
+
+Do not write the rules against the individual hostnames below either, unless your firewall cannot match a domain. Those hostnames change — see [Hostnames change, domains do not](#hostnames-change-domains-do-not).
+
+### Hosts in use today
+
+These are the hostnames you will see in logs and in a proxy's allow decisions right now. They are listed so you can recognize and troubleshoot them, not so you can pin rules to them.
 
 <TableTabs label="Choose product: " group="els-runtimes-network" :labels="{ Linux: 'PHP, Python, Node.js, Ruby', Windows: 'PHP on Windows and .NET', OpenJDK: 'OpenJDK' }">
 
@@ -16,13 +34,11 @@ ELS for Runtimes installs and updates over HTTPS on TCP port 443. If your server
 
 **ELS for PHP, Python, Node.js, and Ruby on Linux**
 
-| Host | Purpose |
-|------|---------|
-| `cln.cloudlinux.com` | Server registration and deregistration |
-| `repo.alt.tuxcare.com` | Installer script, release packages, repository metadata and packages |
-| `repo.alt.tuxcare.bunny.cl-mirror.net` | CDN. `repo.alt.tuxcare.com` redirects repository metadata and package downloads to this host |
+* `cln.cloudlinux.com` — server registration and deregistration
+* `repo.alt.tuxcare.com` — installer script, release packages, repository metadata and packages
+* `repo.alt.tuxcare.bunny.cl-mirror.net` — CDN, where `repo.alt.tuxcare.com` redirects repository metadata and package downloads
 
-These three hosts cover the RPM, DEB, and APK repositories alike — no branch needs a destination of its own.
+These hosts cover the RPM, DEB, and APK repositories alike — no branch needs a destination of its own.
 
 No separate destination is required for the TuxCare signing key: it ships in the `alt-common-release` package and is read from a local file. TCP port 80 is not required either — on `repo.alt.tuxcare.com` it only redirects to HTTPS.
 
@@ -32,11 +48,9 @@ No separate destination is required for the TuxCare signing key: it ships in the
 
 **ELS for PHP on Windows and ELS for .NET**
 
-| Host | Purpose |
-|------|---------|
-| `cln.cloudlinux.com` | Server registration and deregistration |
-| `windows.tuxcare.com` | TuxCare Installer, PowerShell script, and the tokenized download URL |
-| `windows.tuxcare.bunny.cl-mirror.net` | CDN. `.exe`, `.msi`, `.zip`, and `.nupkg` downloads redirect to this host |
+* `cln.cloudlinux.com` — server registration and deregistration
+* `windows.tuxcare.com` — TuxCare Installer, PowerShell script, and the tokenized download URL
+* `windows.tuxcare.bunny.cl-mirror.net` — CDN, where `.exe`, `.msi`, `.zip`, and `.nupkg` downloads are redirected
 
 </template>
 
@@ -44,11 +58,9 @@ No separate destination is required for the TuxCare signing key: it ships in the
 
 **ELS for OpenJDK**
 
-| Host | Purpose |
-|------|---------|
-| `cln.cloudlinux.com` | Server registration and deregistration |
-| `repo.tuxcare.com` | Installer script, repository metadata and packages, and the Windows builds |
-| `repo.tuxcare.bunny.cl-mirror.net` | CDN. `repo.tuxcare.com` redirects repository metadata and RPM and DEB package downloads to this host |
+* `cln.cloudlinux.com` — server registration and deregistration
+* `repo.tuxcare.com` — installer script, repository metadata and packages, and the Windows builds
+* `repo.tuxcare.bunny.cl-mirror.net` — CDN, where `repo.tuxcare.com` redirects repository metadata and RPM and DEB package downloads
 
 The Windows builds are served directly from `repo.tuxcare.com` and do not use the CDN.
 
@@ -56,15 +68,12 @@ The Windows builds are served directly from `repo.tuxcare.com` and do not use th
 
 </TableTabs>
 
-### Allow by hostname, not by IP address
+### Hostnames change, domains do not
 
-Write firewall and proxy rules against the hostnames above. The addresses behind them change without notice: `repo.alt.tuxcare.com` and `repo.tuxcare.com` resolve to TuxCare mirrors with a 30-second TTL, mirrors are retired and replaced over time, and the addresses behind the CDN are anycast. Rules pinned to IP addresses break silently when any of this changes.
+The hostnames above are current, not permanent. Two things move them, which is why the rules belong on the domains:
 
-For the same reason, treat the CDN hostnames as current rather than permanent — TuxCare may change them. This page is the reference; check it before an audit or a firewall review, and after any installation that fails to reach the repository.
-
-:::tip
-If your license is bound to an IP address rather than issued as a license key, and the server has IPv6 connectivity, requests are redirected to a regional `ipv4.repo.tuxcare.<region>.cl-mirror.net` host, which must be allowed as well. Installing with a license key avoids this redirect.
-:::
+* **CDN hostnames are being renamed.** They are moving to the form `bunny.<host>` — `repo.alt.tuxcare.bunny.cl-mirror.net` becomes `bunny.repo.alt.tuxcare.com`. Note that this moves the CDN from one domain to the other, so a rule needs both `*.cl-mirror.net` and `*.tuxcare.com` to survive the change.
+* **A license bound to an IP address can be redirected per region.** If your license is bound to an IP address rather than issued as a license key, and the server has IPv6 connectivity, requests are redirected to a regional host of the form `ipv4.repo.tuxcare.<region>.cl-mirror.net`. The region depends on where the server is, so there is no single hostname to allow — only `*.cl-mirror.net` covers it. Installing with a license key avoids this redirect.
 
 ## Vulnerability Coverage and Target Response Times
 
