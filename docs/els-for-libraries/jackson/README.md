@@ -19,7 +19,7 @@ TuxCare's Endless Lifecycle Support (ELS) for Jackson provides security patches 
 
 | Module | Version |
 |---|---|
-| jackson-databind | 3.1.2 |
+| jackson-databind | 2.7.9.3, 2.8.4, 2.9.6, 2.12.2, 2.12.6, 2.12.6.1, 3.1.2 |
 </template>
 
 <template #Core>
@@ -113,14 +113,14 @@ TuxCare's Endless Lifecycle Support (ELS) for Jackson provides security patches 
 
 | Module | Version |
 |---|---|
-| jackson-core-asl | 1.9.13 |
-| jackson-core-lgpl | 1.9.13 |
-| jackson-jaxrs | 1.9.13 |
-| jackson-mapper-asl | 1.9.13 |
-| jackson-mapper-lgpl | 1.9.13 |
-| jackson-mrbean | 1.9.13 |
-| jackson-smile | 1.9.13 |
-| jackson-xc | 1.9.13 |
+| jackson-core-asl | 1.9.12, 1.9.13 |
+| jackson-core-lgpl | 1.9.12, 1.9.13 |
+| jackson-jaxrs | 1.9.12, 1.9.13 |
+| jackson-mapper-asl | 1.9.12, 1.9.13 |
+| jackson-mapper-lgpl | 1.9.12, 1.9.13 |
+| jackson-mrbean | 1.9.12, 1.9.13 |
+| jackson-smile | 1.9.12, 1.9.13 |
+| jackson-xc | 1.9.12, 1.9.13 |
 </template>
 
 </TableTabs>
@@ -225,11 +225,18 @@ Optionally, you can consume ELS through your own repository manager instead of c
 * ![](/images/shield.webp) [Available fixes](https://tuxcare.com/cve-tracker/fixes?product=Jackson) — Patched versions and changelogs
 * ![](/images/clipboard-notes.webp) [Supported components](https://tuxcare.com/cve-tracker/technologies/?q=Jackson&ecosystem=java) — Full list of product parts covered by ELS
 * ![](/images/shield-alert.webp) [VEX feed](https://security.tuxcare.com/vex/cyclonedx/els_lang_java/org.codehaus.jackson/) — Vulnerability Exploitability eXchange feed
-* ![](/images/unlock-alt.webp) [Source code](/els-for-libraries/managing-els-repository/#javaSources) — Access source JARs in Nexus
-* ![](/images/unlock-alt.webp) [SBOM](/els-for-libraries/machine-readable-security-data/#software-bill-of-materials-sbom) — Software Bill of Materials (security.tuxcare.com)
-* ![](/images/bolt.webp) [Package updates](/els-for-libraries/managing-els-repository/#java) — Update an installed package to a newer TuxCare release
 
 </WhatsNext>
+
+## Related Pages
+
+<RelatedPages>
+
+* ![](/images/wrench.webp) [Managing the ELS Repository](/els-for-libraries/managing-els-repository/#java) — Update a Maven or Gradle version, and get source JARs
+* ![](/images/shield.webp) [Machine-Readable Security Data](/els-for-libraries/machine-readable-security-data/) — SBOM, VEX and GPG signature verification
+* ![](/images/book-alt.webp) [ELS for Language Ecosystems](/els-for-libraries/) — Every ecosystem, package and version covered by ELS
+
+</RelatedPages>
 
 <script setup>
 const mavencreds =

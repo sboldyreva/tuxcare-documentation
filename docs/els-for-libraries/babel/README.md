@@ -10,13 +10,14 @@ TuxCare publishes Babel packages under the `@els-js` scope. For example, `@els-j
 | --- | --- |
 | babel-core | 6.26.0, 7.7.7, 7.10.5, 7.11.5, 7.12.3, 7.12.9, 7.12.13, 7.14.8, 7.16.7, 7.16.12, 7.18.9, 7.20.12, 7.21.0, 7.21.5, 7.22.15, 7.23.0, 7.23.9, 7.24.1, 7.24.5, 7.25.7, 7.25.9, 7.26.0, 7.26.9, 7.28.0, 7.29.0 |
 | babel-generator | 6.26.0, 7.11.5, 7.12.5, 7.14.8, 7.16.7, 7.18.9, 7.21.0, 7.21.5, 7.22.15, 7.23.0, 7.24.1, 7.24.5, 7.25.7, 7.25.9, 7.26.0, 7.29.0 |
-| babel-helpers | 7.11.5, 7.12.5, 7.12.13, 7.14.8, 7.15.4, 7.16.7, 7.18.9, 7.21.0, 7.21.5, 7.22.6, 7.22.15, 7.23.2, 7.23.9, 7.24.0, 7.24.1, 7.24.5, 7.25.6, 7.25.7, 7.25.9, 7.26.0, 7.26.9, 7.29.0 |
+| babel-helpers | 7.5.2, 7.8.4, 7.9.6, 7.10.4, 7.11.5, 7.12.5, 7.12.13, 7.13.17, 7.14.8, 7.15.4, 7.16.7, 7.18.9, 7.20.13, 7.21.0, 7.21.5, 7.22.6, 7.22.15, 7.23.2, 7.23.9, 7.24.0, 7.24.1, 7.24.5, 7.25.6, 7.25.7, 7.25.9, 7.26.0, 7.26.9, 7.29.0 |
 | babel-parser | 7.11.5, 7.12.5, 7.14.8, 7.16.7, 7.18.9, 7.21.0, 7.21.5, 7.22.6, 7.22.15, 7.23.0, 7.23.9, 7.24.1, 7.24.5, 7.25.7, 7.25.9, 7.26.0, 7.29.0 |
 | babel-plugin-transform-modules-systemjs | 7.15.4, 7.16.7, 7.18.9, 7.23.0, 7.23.9, 7.24.1, 7.25.0, 7.25.7, 7.25.9, 7.29.0 |
-| babel-runtime | 6.26.0, 7.11.2, 7.11.5, 7.12.5, 7.12.13, 7.12.18, 7.14.8, 7.15.4, 7.16.7, 7.18.9, 7.21.0, 7.21.5, 7.22.6, 7.22.15, 7.23.1, 7.23.2, 7.23.9, 7.24.0, 7.24.1, 7.24.4, 7.24.5, 7.24.7, 7.25.7, 7.25.9, 7.26.0, 7.26.9, 7.29.0 |
-| babel-runtime-corejs2 | 7.11.2, 7.11.5, 7.12.5, 7.12.13, 7.12.18, 7.14.8, 7.16.7, 7.18.9, 7.21.0, 7.21.5, 7.22.6, 7.22.15, 7.23.2, 7.23.9, 7.24.1, 7.24.5, 7.25.7, 7.25.9, 7.26.0, 7.26.9, 7.29.0 |
-| babel-runtime-corejs3 | 7.11.2, 7.11.5, 7.12.5, 7.12.13, 7.12.18, 7.14.8, 7.15.3, 7.16.7, 7.18.9, 7.21.0, 7.21.5, 7.22.6, 7.22.15, 7.23.2, 7.23.9, 7.24.1, 7.24.5, 7.25.7, 7.25.9, 7.26.0, 7.26.9, 7.29.0 |
-| babel-traverse | 6.26.0, 7.11.5, 7.12.13, 7.14.8, 7.15.4, 7.16.7, 7.18.9, 7.21.0, 7.21.5, 7.22.15, 7.23.2, 7.23.9, 7.24.1, 7.24.5, 7.25.7, 7.25.9, 7.29.0 |
+| babel-runtime | 6.26.0, 7.8.4, 7.9.6, 7.10.5, 7.11.2, 7.11.5, 7.12.5, 7.12.13, 7.12.18, 7.13.17, 7.14.8, 7.15.4, 7.16.7, 7.18.9, 7.20.7, 7.20.13, 7.21.0, 7.21.5, 7.22.6, 7.22.10, 7.22.15, 7.23.1, 7.23.2, 7.23.9, 7.24.0, 7.24.1, 7.24.4, 7.24.5, 7.24.7, 7.25.7, 7.25.9, 7.26.0, 7.26.9, 7.29.0 |
+| babel-runtime-corejs2 | 7.5.2, 7.8.4, 7.9.6, 7.10.5, 7.11.2, 7.11.5, 7.12.5, 7.12.13, 7.12.18, 7.13.17, 7.14.8, 7.16.7, 7.18.9, 7.20.13, 7.21.0, 7.21.5, 7.22.6, 7.22.15, 7.23.2, 7.23.9, 7.24.1, 7.24.5, 7.25.7, 7.25.9, 7.26.0, 7.26.9, 7.29.0 |
+| babel-runtime-corejs3 | 7.8.4, 7.9.6, 7.10.5, 7.11.2, 7.11.5, 7.12.5, 7.12.13, 7.12.18, 7.13.17, 7.14.8, 7.15.3, 7.16.7, 7.18.9, 7.20.13, 7.21.0, 7.21.5, 7.22.6, 7.22.15, 7.23.2, 7.23.9, 7.24.1, 7.24.5, 7.25.7, 7.25.9, 7.26.0, 7.26.9, 7.29.0 |
+| babel-standalone | 7.11.5, 7.22.17, 7.25.7 |
+| babel-traverse | 6.26.0, 7.5.0, 7.9.6, 7.10.5, 7.11.5, 7.12.13, 7.13.17, 7.14.8, 7.15.4, 7.16.7, 7.16.8, 7.17.10, 7.18.9, 7.18.10, 7.20.13, 7.21.0, 7.21.5, 7.22.15, 7.22.17, 7.23.2, 7.23.9, 7.24.1, 7.24.5, 7.25.7, 7.25.9, 7.29.0 |
 | babel-types | 6.26.0, 7.11.5, 7.12.13, 7.14.8, 7.16.7, 7.18.9, 7.21.0, 7.21.5, 7.22.15, 7.23.0, 7.23.9, 7.24.0, 7.24.5, 7.25.7, 7.25.9, 7.26.0, 7.29.0 |
 
 ## Installation
@@ -24,7 +25,7 @@ TuxCare publishes Babel packages under the `@els-js` scope. For example, `@els-j
 <ELSBadge heading>Docker compatible</ELSBadge>
 
 :::tip Have a SecureChain token?
-Follow the [SecureChain installation instructions](https://sc.tuxcare.cloud/guide/developer) instead — the steps below are for username & password access.
+Follow the [TuxCare registry guide](https://sc.tuxcare.cloud/guide/registry) instead. The steps below work only with an ELS token.
 :::
 
 <ELSPrerequisites>
@@ -127,8 +128,16 @@ Follow the [SecureChain installation instructions](https://sc.tuxcare.cloud/guid
 * ![](/images/shield.webp) [Available fixes](https://tuxcare.com/cve-tracker/fixes) — Patched versions and changelogs
 * ![](/images/clipboard-notes.webp) [Supported components](https://tuxcare.com/cve-tracker/technologies/?q=babel&ecosystem=javascript) — Full list of product parts covered by ELS
 * ![](/images/shield-alert.webp) [VEX feed](https://security.tuxcare.com/vex/cyclonedx/els_lang_javascript/) — Vulnerability Exploitability eXchange feed
-* ![](/images/unlock-alt.webp) [SBOM](/els-for-libraries/machine-readable-security-data/#software-bill-of-materials-sbom) — Software Bill of Materials (security.tuxcare.com)
-* ![](/images/bolt.webp) [Package updates](/els-for-libraries/managing-els-repository/#JavaScript) — Update an installed package to a newer TuxCare release
 
 </WhatsNext>
+
+## Related Pages
+
+<RelatedPages>
+
+* ![](/images/wrench.webp) [Managing the ELS Repository](/els-for-libraries/managing-els-repository/#JavaScript) — Reinstall an npm package at a newer TuxCare release
+* ![](/images/shield.webp) [Machine-Readable Security Data](/els-for-libraries/machine-readable-security-data/) — SBOM, VEX and GPG signature verification
+* ![](/images/book-alt.webp) [ELS for Language Ecosystems](/els-for-libraries/) — Every ecosystem, package and version covered by ELS
+
+</RelatedPages>
 

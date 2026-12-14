@@ -5,9 +5,9 @@ TuxCare's Endless Lifecycle Support (ELS) for Apache Maven provides security pat
 ## Supported Versions
 
 * Apache Maven 3.0, 3.0.3, 3.0.5, 3.1.1, 3.2.1, 3.2.3, 3.2.5, 3.3.3, 3.3.9, 3.5.0, 3.5.2, 3.5.4, 3.6.0, 3.6.1, 3.6.2, 3.8.1, 3.8.2, 3.8.4, 3.8.6, 3.8.8, 3.9.4, 3.9.6, 3.9.9, 3.9.11, 3.9.12
-* Apache Maven Archiver 3.1.1, 3.2.0
-* Apache Maven Common Artifact Filters 3.1.0, 3.1.1, 3.2.0
-* Apache Maven Shared Utils 3.2.1
+* Apache Maven Archiver 2.6, 3.1.1, 3.2.0
+* Apache Maven Common Artifact Filters 3.0.1, 3.1.0, 3.1.1, 3.2.0
+* Apache Maven Shared Utils 0.7, 3.2.1, 3.4.2
 
 ## Installation
 
@@ -80,8 +80,15 @@ TuxCare's Endless Lifecycle Support (ELS) for Apache Maven provides security pat
 * ![](/images/shield.webp) [Available fixes](https://tuxcare.com/cve-tracker/fixes?product=Apache+Maven) — Patched versions and changelogs
 * ![](/images/clipboard-notes.webp) [Supported components](https://tuxcare.com/cve-tracker/products?product=Apache+Maven) — Full list of product parts covered by ELS
 * ![](/images/shield-alert.webp) [VEX feed](https://security.tuxcare.com/vex/cyclonedx/els_lang_java/) — Vulnerability Exploitability eXchange feed
-* ![](/images/unlock-alt.webp) [SBOM](/els-for-applications/machine-readable-security-data/#software-bill-of-materials-sbom) — Software Bill of Materials (security.tuxcare.com)
-* ![](/images/shield.webp) [Machine-Readable Security Data](/els-for-applications/machine-readable-security-data/) — SBOM, VEX, signature verification
-* ![](/images/wrench.webp) [Managing the ELS repository](/els-for-applications/managing-els-repository/) — Update to newer versions
 
 </WhatsNext>
+
+## Related Pages
+
+<RelatedPages>
+
+* ![](/images/wrench.webp) [Managing the ELS Repository](/els-for-applications/managing-els-repository/) — Upgrade to a newer version, and get source code
+* ![](/images/shield.webp) [Machine-Readable Security Data](/els-for-applications/machine-readable-security-data/) — SBOM, VEX and GPG signature verification
+* ![](/images/book-alt.webp) [ELS for Applications](/els-for-applications/) — Every application and version covered by ELS
+
+</RelatedPages>

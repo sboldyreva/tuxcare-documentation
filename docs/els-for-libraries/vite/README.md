@@ -8,7 +8,7 @@ TuxCare publishes Vite packages under the `@els-js` scope. For example, `@els-js
 
 | Package | Versions |
 | --- | --- |
-| vite | 2.9.18, 3.2.11, 4.1.5, 4.4.6, 4.5.0, 4.5.5, 4.5.14, 5.0.12, 5.2.11, 5.4.10, 5.4.14, 5.4.21, 6.4.2, 6.4.3, 7.2.6, 7.3.2, 7.3.3, 8.0.8, 8.0.9, 8.0.10, 8.0.12, 8.0.16, 8.1.3 |
+| vite | 2.9.18, 3.2.11, 4.1.5, 4.2.1, 4.3.9, 4.4.6, 4.4.9, 4.5.0, 4.5.3, 4.5.5, 4.5.14, 5.0.5, 5.0.12, 5.1.1, 5.1.6, 5.2.11, 5.4.7, 5.4.8, 5.4.10, 5.4.11, 5.4.14, 5.4.21, 6.4.2, 6.4.3, 7.2.6, 7.3.2, 7.3.3, 8.0.8, 8.0.9, 8.0.10, 8.0.12, 8.0.16, 8.1.3, 8.1.4, 8.1.5 |
 | launch-editor | 2.2.1, 2.6.1, 2.9.1, 2.12.0, 2.13.1, 2.13.2 |
 | vite-node | 2.0.5 |
 
@@ -17,7 +17,7 @@ TuxCare publishes Vite packages under the `@els-js` scope. For example, `@els-js
 <ELSBadge heading>Docker compatible</ELSBadge>
 
 :::tip Have a SecureChain token?
-Follow the [SecureChain installation instructions](https://sc.tuxcare.cloud/guide/developer) instead — the steps below are for username & password access.
+Follow the [TuxCare registry guide](https://sc.tuxcare.cloud/guide/registry) instead. The steps below work only with an ELS token.
 :::
 
 <ELSPrerequisites>
@@ -139,8 +139,16 @@ Follow the [SecureChain installation instructions](https://sc.tuxcare.cloud/guid
 * ![](/images/shield.webp) [Available fixes](https://tuxcare.com/cve-tracker/fixes?product=Vite) — Patched versions and changelogs
 * ![](/images/clipboard-notes.webp) [Supported components](https://tuxcare.com/cve-tracker/technologies/?package=vite&ecosystem=javascript) — Full list of product parts covered by ELS
 * ![](/images/shield-alert.webp) [VEX feed](https://security.tuxcare.com/vex/cyclonedx/els_lang_javascript/vite/) — Vulnerability Exploitability eXchange feed
-* ![](/images/unlock-alt.webp) [SBOM](/els-for-libraries/machine-readable-security-data/#software-bill-of-materials-sbom) — Software Bill of Materials (security.tuxcare.com)
-* ![](/images/bolt.webp) [Package updates](/els-for-libraries/managing-els-repository/#JavaScript) — Update an installed package to a newer TuxCare release
 
 </WhatsNext>
+
+## Related Pages
+
+<RelatedPages>
+
+* ![](/images/wrench.webp) [Managing the ELS Repository](/els-for-libraries/managing-els-repository/#JavaScript) — Reinstall an npm package at a newer TuxCare release
+* ![](/images/shield.webp) [Machine-Readable Security Data](/els-for-libraries/machine-readable-security-data/) — SBOM, VEX and GPG signature verification
+* ![](/images/book-alt.webp) [ELS for Language Ecosystems](/els-for-libraries/) — Every ecosystem, package and version covered by ELS
+
+</RelatedPages>
 

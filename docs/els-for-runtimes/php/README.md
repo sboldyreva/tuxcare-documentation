@@ -3539,7 +3539,7 @@ Extensions marked *TS only* or *NTS only* are available only in the Thread Safe 
 
   <template #PHP_5.2_Windows_extensions>
 
-  <TableTabs buttons :bottom-line="false">
+  <TableTabs buttons>
 
   <template #Built-in>
 
@@ -3712,7 +3712,7 @@ Extensions marked *TS only* or *NTS only* are available only in the Thread Safe 
 
   <template #PHP_5.4_Windows_extensions>
 
-  <TableTabs buttons :bottom-line="false">
+  <TableTabs buttons>
 
   <template #Built-in>
 
@@ -3816,7 +3816,7 @@ Extensions marked *TS only* or *NTS only* are available only in the Thread Safe 
 
   <template #PHP_5.6_Windows_extensions>
 
-  <TableTabs buttons :bottom-line="false">
+  <TableTabs buttons>
 
   <template #Built-in>
 
@@ -3916,7 +3916,7 @@ Extensions marked *TS only* or *NTS only* are available only in the Thread Safe 
 
   <template #PHP_7.2_Windows_extensions>
 
-  <TableTabs buttons :bottom-line="false">
+  <TableTabs buttons>
 
   <template #Built-in>
 
@@ -4016,7 +4016,7 @@ Extensions marked *TS only* or *NTS only* are available only in the Thread Safe 
 
   <template #PHP_7.3_Windows_extensions>
 
-  <TableTabs buttons :bottom-line="false">
+  <TableTabs buttons>
 
   <template #Built-in>
 
@@ -4116,7 +4116,7 @@ Extensions marked *TS only* or *NTS only* are available only in the Thread Safe 
 
   <template #PHP_7.4_Windows_extensions>
 
-  <TableTabs buttons :bottom-line="false">
+  <TableTabs buttons>
 
   <template #Built-in>
 
@@ -4215,7 +4215,7 @@ Extensions marked *TS only* or *NTS only* are available only in the Thread Safe 
 
   <template #PHP_8.0_Windows_extensions>
 
-  <TableTabs buttons :bottom-line="false">
+  <TableTabs buttons>
 
   <template #Built-in>
 
@@ -4312,7 +4312,7 @@ Extensions marked *TS only* or *NTS only* are available only in the Thread Safe 
 
   <template #PHP_8.1_Windows_extensions>
 
-  <TableTabs buttons :bottom-line="false">
+  <TableTabs buttons>
 
   <template #Built-in>
 
@@ -4673,7 +4673,16 @@ This guide also uses **SaxonC-HE** as an example. Be sure to adjust file names a
 * ![](/images/eye.webp) [CVE Tracker](https://tuxcare.com/cve-tracker/?product=PHP) — Track vulnerability fixes and updates
 * ![](/images/shield.webp) [Available fixes](https://tuxcare.com/cve-tracker/fixes?product=PHP) — Patched versions and changelogs
 * ![](/images/clipboard-notes.webp) [Supported components](https://tuxcare.com/cve-tracker/products?product=PHP) — Full list of product parts covered by ELS
-* ![](/images/shield.webp) [Machine-Readable Security Data](/els-for-runtimes/machine-readable-security-data/#php) — Open Vulnerability and Assessment Language (OVAL), Common Security Advisory Framework (CSAF), Errata, and RSS feeds for PHP ELS
 * ![](/images/clipboard-notes.webp) [PHP Changelog](https://changelog.cloudlinux.com/) — latest updates, fixes, and enhancements for ALT-PHP
 
 </WhatsNext>
+
+## Related Pages
+
+<RelatedPages>
+
+* ![](/images/wrench.webp) [Local Mirror for ELS PHP](/local-mirror-for-els-php/) — Serve ELS updates from inside your network
+* ![](/images/shield.webp) [Machine-Readable Security Data](/els-for-runtimes/machine-readable-security-data/#php) — Errata, OVAL, CSAF and GPG signature verification
+* ![](/images/book-alt.webp) [ELS for Runtimes](/els-for-runtimes/) — Every runtime and version covered by ELS
+
+</RelatedPages>

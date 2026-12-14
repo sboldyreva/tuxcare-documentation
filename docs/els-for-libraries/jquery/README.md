@@ -4,14 +4,14 @@ Endless Lifecycle Support (ELS) for jQuery from TuxCare provides security fixes 
 
 ## Supported Versions
 
-* jQuery 1.3.2, 1.4.1, 1.4.2, 1.4.3, 1.8.2, 1.8.3, 1.9.1, 1.11.1, 1.11.3, 1.12.4, 2.1.3, 2.1.4, 2.2.4, 3.1.1, 3.2.1, 3.3.1, 3.4.1, 3.6.0, 3.6.3, 3.7.1
+* jQuery 1.3.2, 1.4.1, 1.4.2, 1.4.3, 1.8.2, 1.8.3, 1.9.1, 1.11.1, 1.11.3, 1.12.4, 2.1.3, 2.1.4, 2.2.4, 3.1.1, 3.2.1, 3.3.1, 3.4.1, 3.5.0, 3.5.1, 3.6.0, 3.6.3, 3.7.1
 
 ## Installation
 
 <ELSBadge heading>Docker compatible</ELSBadge>
 
 :::tip Have a SecureChain token?
-Follow the [SecureChain installation instructions](https://sc.tuxcare.cloud/guide/developer) instead — the steps below are for username & password access.
+Follow the [TuxCare registry guide](https://sc.tuxcare.cloud/guide/registry) instead. The steps below work only with an ELS token.
 :::
 
 <ELSPrerequisites>
@@ -271,7 +271,15 @@ Follow the [SecureChain installation instructions](https://sc.tuxcare.cloud/guid
 * ![](/images/shield.webp) [Available fixes](https://tuxcare.com/cve-tracker/fixes?product=jQuery) — Patched versions and changelogs
 * ![](/images/clipboard-notes.webp) [Supported components](https://tuxcare.com/cve-tracker/technologies/?package=jquery&ecosystem=javascript) — Full list of product parts covered by ELS
 * ![](/images/shield-alert.webp) [VEX feed](https://security.tuxcare.com/vex/cyclonedx/els_lang_javascript/) — Vulnerability Exploitability eXchange feed
-* ![](/images/unlock-alt.webp) [SBOM](/els-for-libraries/machine-readable-security-data/#software-bill-of-materials-sbom) — Software Bill of Materials (security.tuxcare.com)
-* ![](/images/bolt.webp) [Package updates](/els-for-libraries/managing-els-repository/#JavaScript) — Update an installed package to a newer TuxCare release
 
 </WhatsNext>
+
+## Related Pages
+
+<RelatedPages>
+
+* ![](/images/wrench.webp) [Managing the ELS Repository](/els-for-libraries/managing-els-repository/#JavaScript) — Reinstall an npm package at a newer TuxCare release
+* ![](/images/shield.webp) [Machine-Readable Security Data](/els-for-libraries/machine-readable-security-data/) — SBOM, VEX and GPG signature verification
+* ![](/images/book-alt.webp) [ELS for Language Ecosystems](/els-for-libraries/) — Every ecosystem, package and version covered by ELS
+
+</RelatedPages>

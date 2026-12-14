@@ -6,9 +6,10 @@ Endless Lifecycle Support (ELS) for Yii 2 from TuxCare provides security fixes f
 
 * **Yii**
   * **creocoder/yii2-nested-sets** 0.9.0
-  * **Yii 2** 2.0.54
   * **yii2tech/ar-softdelete** 1.0.4
+  * **yiisoft/yii2** 2.0.38, 2.0.48.1, 2.0.55
   * **yiisoft/yii2-debug** 2.1.27
+  * **yiisoft/yii2-dev** 2.0.54
   * **yiisoft/yii2-swiftmailer** 2.1.3
   * **yiisoft/yii2-symfonymailer** 2.0.4
 
@@ -118,10 +119,18 @@ This allows Composer to fall back to Packagist for packages not available in the
 * ![](/images/bolt.webp) [Available fixes](https://tuxcare.com/cve-tracker/fixes?q=yiisoft%2Fyii2-dev) — Patched versions and changelogs
 * ![](/images/clipboard-notes.webp) [Supported components](https://tuxcare.com/cve-tracker/technologies/?q=yiisoft%2Fyii2-dev) — Full list of product parts covered by ELS
 * ![](/images/shield-alert.webp) [VEX feed](https://security.tuxcare.com/vex/cyclonedx/els_lang_php/yiisoft/yii2-dev/) — Vulnerability Exploitability eXchange feed
-* ![](/images/unlock-alt.webp) [SBOM](/els-for-libraries/machine-readable-security-data/#software-bill-of-materials-sbom) — Software Bill of Materials (security.tuxcare.com)
-* ![](/images/wrench.webp) [Package updates](/els-for-libraries/managing-els-repository/#PHP) — Upgrade to a newer version
 
 </WhatsNext>
+
+## Related Pages
+
+<RelatedPages>
+
+* ![](/images/wrench.webp) [Managing the ELS Repository](/els-for-libraries/managing-els-repository/#PHP) — Upgrade a Composer package to a newer TuxCare release
+* ![](/images/shield.webp) [Machine-Readable Security Data](/els-for-libraries/machine-readable-security-data/) — SBOM, VEX and GPG signature verification
+* ![](/images/book-alt.webp) [ELS for Language Ecosystems](/els-for-libraries/) — Every ecosystem, package and version covered by ELS
+
+</RelatedPages>
 
 <script setup>
 

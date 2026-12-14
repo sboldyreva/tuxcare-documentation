@@ -12,7 +12,7 @@ Have a subscription for an individual library or framework? Use the installation
 
 An ELS for Language Ecosystems subscription covers an entire language ecosystem rather than an individual library: TuxCare-patched versions of all supported packages for that language are delivered through the TuxCare-managed registry.
 
-* **JavaScript** — covers TuxCare-patched versions of supported npm packages, delivered through the TuxCare npm registry as drop-in replacements for their end-of-life upstream releases. Follow the installation instructions in the [SecureChain user guide](https://sc.tuxcare.cloud/guide/developer).
+* **JavaScript** — covers TuxCare-patched versions of supported npm packages, delivered through the TuxCare npm registry as drop-in replacements for their end-of-life upstream releases. To install them, follow the [TuxCare registry guide](https://sc.tuxcare.cloud/guide/registry).
 
 * **Java** — covers TuxCare-patched versions of supported Java libraries, delivered through a TuxCare-managed Maven repository as drop-in replacements for their end-of-life upstream releases. Installation instructions are provided during onboarding; if you need them again, contact the team through the [TuxCare Support Portal](https://tuxcare.com/support-portal/).
 
@@ -68,7 +68,16 @@ It delivers 24/7/365 access to TuxCare’s support team through the [TuxCare Sup
 
 <WhatsNext hide-title>
 
-* ![](/images/shield-alert.webp) [Machine-Readable Security Data](./machine-readable-security-data/) — SBOM and VEX feeds, formats, and consumption guidance
 * ![](/images/eye.webp) [CVE Tracker](https://tuxcare.com/cve-tracker/) — Track vulnerability fixes and updates
 
 </WhatsNext>
+
+## Related Pages
+
+<RelatedPages>
+
+* ![](/images/wrench.webp) [Managing the ELS Repository](/els-for-libraries/managing-els-repository/) — Upgrade an installed package, and get source archives
+* ![](/images/shield.webp) [Machine-Readable Security Data](/els-for-libraries/machine-readable-security-data/) — SBOM, VEX and GPG signature verification
+* ![](/images/book-alt.webp) [Tracking Security Updates](/els-for-libraries/tracking-security-updates/) — Email and RSS notifications for new fixes
+
+</RelatedPages>

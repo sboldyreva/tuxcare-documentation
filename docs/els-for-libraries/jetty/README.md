@@ -4,7 +4,7 @@ TuxCare's Endless Lifecycle Support (ELS) for Eclipse Jetty provides security pa
 
 ## Supported Versions
 
-* Eclipse Jetty 7.6.0.v20120127, 8.2.0.v20160908, 9.2.3.v20140905, 9.2.16.v20160414, 9.4.24.v20191120, 9.4.41.v20210516, 9.4.48.v20220622, 9.4.50.v20221201, 9.4.51.v20230217, 9.4.53.v20231009, 9.4.57.v20241219, 9.4.58.v20250814, 9.4.59, 9.4.60, 9.4.61, 9.4.62, 9.4.63, 9.4.64, 9.4.65, 9.4.66, 10.0.26, 10.0.27, 10.0.28, 10.0.29, 10.0.30, 10.0.31, 10.0.32, 10.0.33, 10.0.34, 11.0.18, 11.0.19, 11.0.26, 11.0.27, 11.0.28, 11.0.29, 11.0.30, 11.0.31, 11.0.32, 11.0.33, 11.0.34, 12.0.22
+* Eclipse Jetty 7.6.0.v20120127, 8.2.0.v20160908, 9.2.3.v20140905, 9.2.5.v20141112, 9.2.13.v20150730, 9.2.16.v20160414, 9.4.24.v20191120, 9.4.41.v20210516, 9.4.48.v20220622, 9.4.50.v20221201, 9.4.51.v20230217, 9.4.53.v20231009, 9.4.57.v20241219, 9.4.58.v20250814, 9.4.59, 9.4.60, 9.4.61, 9.4.62, 9.4.63, 9.4.64, 9.4.65, 9.4.66, 9.4.67, 10.0.26, 10.0.27, 10.0.28, 10.0.29, 10.0.30, 10.0.31, 10.0.32, 10.0.33, 10.0.34, 10.0.35, 11.0.18, 11.0.19, 11.0.26, 11.0.27, 11.0.28, 11.0.29, 11.0.30, 11.0.31, 11.0.32, 11.0.33, 11.0.34, 11.0.35, 12.0.22
 
 ## Installation
 
@@ -112,11 +112,18 @@ Optionally, you can consume ELS through your own repository manager instead of c
 * ![](/images/shield.webp) [Available fixes](https://tuxcare.com/cve-tracker/fixes?product=Eclipse+Jetty) — Patched versions and changelogs
 * ![](/images/clipboard-notes.webp) [Supported components](https://tuxcare.com/cve-tracker/technologies/?q=Eclipse+Jetty) — Full list of product parts covered by ELS
 * ![](/images/shield-alert.webp) [VEX feed](https://security.tuxcare.com/vex/cyclonedx/els_lang_java/org.eclipse.jetty/) — Vulnerability Exploitability eXchange feed
-* ![](/images/unlock-alt.webp) [Source code](/els-for-libraries/managing-els-repository/#javaSources) — Access source JARs in Nexus
-* ![](/images/unlock-alt.webp) [SBOM](/els-for-libraries/machine-readable-security-data/#software-bill-of-materials-sbom) — Software Bill of Materials (security.tuxcare.com)
-* ![](/images/bolt.webp) [Package updates](/els-for-libraries/managing-els-repository/#java) — Update an installed package to a newer TuxCare release
 
 </WhatsNext>
+
+## Related Pages
+
+<RelatedPages>
+
+* ![](/images/wrench.webp) [Managing the ELS Repository](/els-for-libraries/managing-els-repository/#java) — Update a Maven or Gradle version, and get source JARs
+* ![](/images/shield.webp) [Machine-Readable Security Data](/els-for-libraries/machine-readable-security-data/) — SBOM, VEX and GPG signature verification
+* ![](/images/book-alt.webp) [ELS for Language Ecosystems](/els-for-libraries/) — Every ecosystem, package and version covered by ELS
+
+</RelatedPages>
 
 <script setup>
 const mavencreds =

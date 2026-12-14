@@ -4,8 +4,8 @@ TuxCare's Endless Lifecycle Support (ELS) for Protobuf provides security patches
 
 ## Supported Versions
 
-* Protobuf 2.5.0, 2.6.1, 3.2.0, 3.3.0, 3.6.1, 3.7.1, 3.9.0, 3.9.1, 3.11.0, 3.11.4, 3.12.0, 3.12.2, 3.16.1, 3.19.2, 3.19.6, 3.20.1, 3.21.1, 3.21.5, 3.21.6, 3.21.7, 3.21.8, 3.21.9, 3.21.12, 3.25.1, 3.25.3
-* protobufjs-cli 2.4.2
+* Protobuf 2.5.0, 2.6.1, 3.0.0, 3.2.0, 3.3.0, 3.6.1, 3.7.1, 3.9.0, 3.9.1, 3.11.0, 3.11.4, 3.12.0, 3.12.2, 3.16.1, 3.19.2, 3.19.6, 3.20.1, 3.21.1, 3.21.5, 3.21.6, 3.21.7, 3.21.8, 3.21.9, 3.21.12, 3.22.0, 3.24.0, 3.24.4, 3.25.1, 3.25.3
+* protobufjs-cli 1.1.2, 1.2.1, 2.4.2
 
 ## Installation
 
@@ -107,11 +107,18 @@ Optionally, you can consume ELS through your own repository manager instead of c
 * ![](/images/shield.webp) [Available fixes](https://tuxcare.com/cve-tracker/fixes?product=Protocol+Buffers) — Patched versions and changelogs
 * ![](/images/clipboard-notes.webp) [Supported components](https://tuxcare.com/cve-tracker/technologies/?q=Protocol+Buffers) — Full list of product parts covered by ELS
 * ![](/images/shield-alert.webp) [VEX feed](https://security.tuxcare.com/vex/cyclonedx/els_lang_java/com.google.protobuf/) — Vulnerability Exploitability eXchange feed
-* ![](/images/unlock-alt.webp) [Source code](/els-for-libraries/managing-els-repository/#javaSources) — Access source JARs in Nexus
-* ![](/images/unlock-alt.webp) [SBOM](/els-for-libraries/machine-readable-security-data/#software-bill-of-materials-sbom) — Software Bill of Materials (security.tuxcare.com)
-* ![](/images/bolt.webp) [Package updates](/els-for-libraries/managing-els-repository/#java) — Update an installed package to a newer TuxCare release
 
 </WhatsNext>
+
+## Related Pages
+
+<RelatedPages>
+
+* ![](/images/wrench.webp) [Managing the ELS Repository](/els-for-libraries/managing-els-repository/#java) — Update a Maven or Gradle version, and get source JARs
+* ![](/images/shield.webp) [Machine-Readable Security Data](/els-for-libraries/machine-readable-security-data/) — SBOM, VEX and GPG signature verification
+* ![](/images/book-alt.webp) [ELS for Language Ecosystems](/els-for-libraries/) — Every ecosystem, package and version covered by ELS
+
+</RelatedPages>
 
 <!-- data for Protobuf instructions used in code blocks -->
 
