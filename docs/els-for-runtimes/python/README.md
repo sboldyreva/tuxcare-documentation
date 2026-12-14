@@ -78,7 +78,7 @@ TuxCare provides additional security support for Python versions after the end o
 
 * A valid TuxCare ELS license key — contact [sales@tuxcare.com](mailto:sales@tuxcare.com) to obtain one
 * Root or `sudo` access to the server
-* TCP port 443 open to `cln.cloudlinux.com`, `*.tuxcare.com`, and `*.cl-mirror.net`. Write the rules against these domains, not against IP addresses or individual hostnames — see [Network requirements](/els-for-runtimes/#what-to-allow)
+* TCP port 443 open to `cln.cloudlinux.com`, `repo.alt.tuxcare.com`, and `repo.alt.tuxcare.bunny.cl-mirror.net` (CDN) — see [Network requirements](/els-for-runtimes/#Linux)
 
 </ELSPrerequisites>
 
