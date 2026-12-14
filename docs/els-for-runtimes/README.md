@@ -8,7 +8,9 @@
 
 ## Network requirements
 
-ELS for Runtimes installs and updates over HTTPS on TCP port 443. If your servers sit behind a restrictive firewall, allow the three hosts your product uses, including the CDN host that the repository host redirects downloads to.
+ELS for Runtimes installs and updates over HTTPS on TCP port 443. If your servers sit behind a restrictive firewall, allow the three hosts your product uses, including the CDN host that the repository host redirects downloads to. Allow them by hostname, not by IP address: the addresses behind them change, and CDN hostnames can change as well — check this page if an installation stops reaching the repository.
+
+If your license is bound to an IP address rather than issued as a license key, and the server has IPv6 connectivity, requests are redirected to a regional `ipv4.repo.tuxcare.<region>.cl-mirror.net` host, which must be allowed as well. Installing with a license key avoids this redirect.
 
 <TableTabs label="Choose product: " group="els-runtimes-network">
 
@@ -47,10 +49,6 @@ The Windows builds come directly from `repo.tuxcare.com` and do not use the CDN.
 </template>
 
 </TableTabs>
-
-Allow these hosts by hostname, not by IP address: the addresses behind them change. CDN hostnames can change as well, so check this page if an installation stops reaching the repository.
-
-If your license is bound to an IP address rather than issued as a license key, and the server has IPv6 connectivity, requests are redirected to a regional `ipv4.repo.tuxcare.<region>.cl-mirror.net` host, which must be allowed as well. Installing with a license key avoids this redirect.
 
 ## Vulnerability Coverage and Target Response Times
 
