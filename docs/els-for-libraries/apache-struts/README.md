@@ -9,7 +9,7 @@ TuxCare's ELS for Apache Struts™ service provides solutions for organizations 
 
 ## Supported Versions
 
-* Apache Struts™ 1.3.5, 2.5.33
+* Apache Struts™ 1.2.7, 1.2.9, 1.3.5, 2.5.33
 
 ## Installation
 
