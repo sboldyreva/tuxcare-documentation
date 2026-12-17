@@ -7,7 +7,6 @@
     "docs:dev": "vuepress dev docs",
     "docs:build": "node scripts/generate-llms-full.mjs && vuepress build docs",
     "a11y": "node scripts/a11y-check.mjs",
-    "sync:angular": "node scripts/sync-angular-packages.mjs",
     "dev": "vite",
     "build": "vue-tsc && vite build",
     "preview": "vite preview"
