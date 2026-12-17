@@ -4,28 +4,33 @@ Endless Lifecycle Support (ELS) for Angular from TuxCare provides security fixes
 
 ## Supported Versions
 
-ELS for Angular covers Angular 4 through 20. Select a version to see the packages TuxCare maintains for it and the upstream releases each package is built from.
+ELS for Angular covers Angular 4 through 20. Select a version to see the releases TuxCare patches for it and the packages each release covers.
 
 <TableTabs label="Choose Angular version: ">
 
 <template #Angular_20>
 
 ```text
-@angular/animations                20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
-@angular/common                    20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
-@angular/compiler                  20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
-@angular/compiler-cli              20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
-@angular/core                      20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
-@angular/elements                  20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
-@angular/forms                     20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
-@angular/language-service          20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
-@angular/localize                  20.0.0, 20.0.7, 20.3.30, 20.3.35
-@angular/platform-browser          20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
-@angular/platform-browser-dynamic  20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
-@angular/platform-server           20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
-@angular/router                    20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
-@angular/service-worker            20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
-@angular/upgrade                   20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
+Angular 20
+
+Releases 20.0.0, 20.0.7, 20.3.12, 20.3.30, 20.3.35
+  @angular/animations
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/language-service
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
+
+Releases 20.0.0, 20.0.7, 20.3.30, 20.3.35
+  @angular/localize
 ```
 
 </template>
@@ -33,29 +38,38 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_19>
 
 ```text
-@angular-devkit/build-angular      19.2.27
-@angular-devkit/core               19.2.25, 19.2.27
-@angular/animations                19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/bazel                     19.2.18, 19.2.21, 19.2.23
-@angular/build                     19.2.25, 19.2.27
-@angular/cli                       19.2.25, 19.2.27
-@angular/common                    19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/compiler                  19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/compiler-cli              19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/core                      19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/create                    19.2.25, 19.2.27
-@angular/elements                  19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/forms                     19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/language-service          19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/localize                  19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/platform-browser          19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/platform-browser-dynamic  19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/platform-server           19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/pwa                       19.2.25, 19.2.27
-@angular/router                    19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/service-worker            19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
-@angular/ssr                       19.2.25, 19.2.27
-@angular/upgrade                   19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
+Angular 19
+
+Releases 19.2.14, 19.2.18, 19.2.21, 19.2.23, 19.2.25
+  @angular/animations
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/language-service
+  @angular/localize
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
+
+Releases 19.2.25, 19.2.27
+  @angular-devkit/core
+  @angular/build
+  @angular/cli
+  @angular/create
+  @angular/pwa
+  @angular/ssr
+
+Releases 19.2.18, 19.2.21, 19.2.23
+  @angular/bazel
+
+Releases 19.2.27
+  @angular-devkit/build-angular
 ```
 
 </template>
@@ -63,27 +77,34 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_18>
 
 ```text
-@angular/animations                18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/bazel                     18.1.2, 18.2.12, 18.2.14
-@angular/build                     18.2.21
-@angular/cli                       18.2.21
-@angular/common                    18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/compiler                  18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/compiler-cli              18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/core                      18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/create                    18.2.21
-@angular/elements                  18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/forms                     18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/language-service          18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/localize                  18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/platform-browser          18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/platform-browser-dynamic  18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/platform-server           18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/pwa                       18.2.21
-@angular/router                    18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/service-worker            18.1.2, 18.2.12, 18.2.13, 18.2.14
-@angular/ssr                       18.2.21
-@angular/upgrade                   18.1.2, 18.2.12, 18.2.13, 18.2.14
+Angular 18
+
+Releases 18.1.2, 18.2.12, 18.2.13, 18.2.14
+  @angular/animations
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/language-service
+  @angular/localize
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
+
+Releases 18.2.21
+  @angular/build
+  @angular/cli
+  @angular/create
+  @angular/pwa
+  @angular/ssr
+
+Releases 18.1.2, 18.2.12, 18.2.14
+  @angular/bazel
 ```
 
 </template>
@@ -91,26 +112,31 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_17>
 
 ```text
-@angular/animations                17.1.0, 17.3.12
-@angular/bazel                     17.1.0, 17.3.12
-@angular/cli                       17.3.17
-@angular/common                    17.1.0, 17.3.12
-@angular/compiler                  17.1.0, 17.3.12
-@angular/compiler-cli              17.1.0, 17.3.12
-@angular/core                      17.1.0, 17.3.12
-@angular/create                    17.3.17
-@angular/elements                  17.1.0, 17.3.12
-@angular/forms                     17.1.0, 17.3.12
-@angular/language-service          17.1.0, 17.3.12
-@angular/localize                  17.1.0, 17.3.12
-@angular/platform-browser          17.1.0, 17.3.12
-@angular/platform-browser-dynamic  17.1.0, 17.3.12
-@angular/platform-server           17.1.0, 17.3.12
-@angular/pwa                       17.3.17
-@angular/router                    17.1.0, 17.3.12
-@angular/service-worker            17.1.0, 17.3.12
-@angular/ssr                       17.3.17
-@angular/upgrade                   17.1.0, 17.3.12
+Angular 17
+
+Releases 17.1.0, 17.3.12
+  @angular/animations
+  @angular/bazel
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/language-service
+  @angular/localize
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
+
+Releases 17.3.17
+  @angular/cli
+  @angular/create
+  @angular/pwa
+  @angular/ssr
 ```
 
 </template>
@@ -118,22 +144,27 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_16>
 
 ```text
-@angular/animations                16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/bazel                     16.2.7, 16.2.11, 16.2.12
-@angular/common                    16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/compiler                  16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/compiler-cli              16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/core                      16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/elements                  16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/forms                     16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/language-service          16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/localize                  16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/platform-browser          16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/platform-browser-dynamic  16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/platform-server           16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/router                    16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/service-worker            16.0.1, 16.2.7, 16.2.11, 16.2.12
-@angular/upgrade                   16.0.1, 16.2.7, 16.2.11, 16.2.12
+Angular 16
+
+Releases 16.0.1, 16.2.7, 16.2.11, 16.2.12
+  @angular/animations
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/language-service
+  @angular/localize
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
+
+Releases 16.2.7, 16.2.11, 16.2.12
+  @angular/bazel
 ```
 
 </template>
@@ -141,22 +172,25 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_15>
 
 ```text
-@angular/animations                15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/bazel                     15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/common                    15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/compiler                  15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/compiler-cli              15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/core                      15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/elements                  15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/forms                     15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/language-service          15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/localize                  15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/platform-browser          15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/platform-browser-dynamic  15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/platform-server           15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/router                    15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/service-worker            15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
-@angular/upgrade                   15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
+Angular 15
+
+Releases 15.0.3, 15.2.1, 15.2.2, 15.2.6, 15.2.9, 15.2.10
+  @angular/animations
+  @angular/bazel
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/language-service
+  @angular/localize
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
 ```
 
 </template>
@@ -164,22 +198,25 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_14>
 
 ```text
-@angular/animations                14.2.8, 14.2.12, 14.3.0
-@angular/bazel                     14.2.8, 14.2.12, 14.3.0
-@angular/common                    14.2.8, 14.2.12, 14.3.0
-@angular/compiler                  14.2.8, 14.2.12, 14.3.0
-@angular/compiler-cli              14.2.8, 14.2.12, 14.3.0
-@angular/core                      14.2.8, 14.2.12, 14.3.0
-@angular/elements                  14.2.8, 14.2.12, 14.3.0
-@angular/forms                     14.2.8, 14.2.12, 14.3.0
-@angular/language-service          14.2.8, 14.2.12, 14.3.0
-@angular/localize                  14.2.8, 14.2.12, 14.3.0
-@angular/platform-browser          14.2.8, 14.2.12, 14.3.0
-@angular/platform-browser-dynamic  14.2.8, 14.2.12, 14.3.0
-@angular/platform-server           14.2.8, 14.2.12, 14.3.0
-@angular/router                    14.2.8, 14.2.12, 14.3.0
-@angular/service-worker            14.2.8, 14.2.12, 14.3.0
-@angular/upgrade                   14.2.8, 14.2.12, 14.3.0
+Angular 14
+
+Releases 14.2.8, 14.2.12, 14.3.0
+  @angular/animations
+  @angular/bazel
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/language-service
+  @angular/localize
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
 ```
 
 </template>
@@ -187,22 +224,25 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_13>
 
 ```text
-@angular/animations                13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/bazel                     13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/common                    13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/compiler                  13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/compiler-cli              13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/core                      13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/elements                  13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/forms                     13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/language-service          13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/localize                  13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/platform-browser          13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/platform-browser-dynamic  13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/platform-server           13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/router                    13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/service-worker            13.3.0, 13.3.11, 13.3.12, 13.4.0
-@angular/upgrade                   13.3.0, 13.3.11, 13.3.12, 13.4.0
+Angular 13
+
+Releases 13.3.0, 13.3.11, 13.3.12, 13.4.0
+  @angular/animations
+  @angular/bazel
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/language-service
+  @angular/localize
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
 ```
 
 </template>
@@ -210,22 +250,25 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_12>
 
 ```text
-@angular/animations                12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/bazel                     12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/common                    12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/compiler                  12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/compiler-cli              12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/core                      12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/elements                  12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/forms                     12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/language-service          12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/localize                  12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/platform-browser          12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/platform-browser-dynamic  12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/platform-server           12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/router                    12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/service-worker            12.0.0, 12.2.0, 12.2.16, 12.2.17
-@angular/upgrade                   12.0.0, 12.2.0, 12.2.16, 12.2.17
+Angular 12
+
+Releases 12.0.0, 12.2.0, 12.2.16, 12.2.17
+  @angular/animations
+  @angular/bazel
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/language-service
+  @angular/localize
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
 ```
 
 </template>
@@ -233,22 +276,25 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_11>
 
 ```text
-@angular/animations                11.2.0, 11.2.11, 11.2.14
-@angular/bazel                     11.2.0, 11.2.11, 11.2.14
-@angular/common                    11.2.0, 11.2.11, 11.2.14
-@angular/compiler                  11.2.0, 11.2.11, 11.2.14
-@angular/compiler-cli              11.2.0, 11.2.11, 11.2.14
-@angular/core                      11.2.0, 11.2.11, 11.2.14
-@angular/elements                  11.2.0, 11.2.11, 11.2.14
-@angular/forms                     11.2.0, 11.2.11, 11.2.14
-@angular/language-service          11.2.0, 11.2.11, 11.2.14
-@angular/localize                  11.2.0, 11.2.11, 11.2.14
-@angular/platform-browser          11.2.0, 11.2.11, 11.2.14
-@angular/platform-browser-dynamic  11.2.0, 11.2.11, 11.2.14
-@angular/platform-server           11.2.0, 11.2.11, 11.2.14
-@angular/router                    11.2.0, 11.2.11, 11.2.14
-@angular/service-worker            11.2.0, 11.2.11, 11.2.14
-@angular/upgrade                   11.2.0, 11.2.11, 11.2.14
+Angular 11
+
+Releases 11.2.0, 11.2.11, 11.2.14
+  @angular/animations
+  @angular/bazel
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/language-service
+  @angular/localize
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
 ```
 
 </template>
@@ -256,24 +302,27 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_10>
 
 ```text
-@angular/animations                  10.1.0, 10.2.5
-@angular/bazel                       10.1.0, 10.2.5
-@angular/common                      10.1.0, 10.2.5
-@angular/compiler                    10.1.0, 10.2.5
-@angular/compiler-cli                10.1.0, 10.2.5
-@angular/core                        10.1.0, 10.2.5
-@angular/elements                    10.1.0, 10.2.5
-@angular/forms                       10.1.0, 10.2.5
-@angular/language-service            10.1.0, 10.2.5
-@angular/localize                    10.1.0, 10.2.5
-@angular/platform-browser            10.1.0, 10.2.5
-@angular/platform-browser-dynamic    10.1.0, 10.2.5
-@angular/platform-server             10.1.0, 10.2.5
-@angular/platform-webworker          10.1.0, 10.2.5
-@angular/platform-webworker-dynamic  10.1.0, 10.2.5
-@angular/router                      10.1.0, 10.2.5
-@angular/service-worker              10.1.0, 10.2.5
-@angular/upgrade                     10.1.0, 10.2.5
+Angular 10
+
+Releases 10.1.0, 10.2.5
+  @angular/animations
+  @angular/bazel
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/language-service
+  @angular/localize
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/platform-webworker
+  @angular/platform-webworker-dynamic
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
 ```
 
 </template>
@@ -281,24 +330,27 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_9>
 
 ```text
-@angular/animations                  9.0.0, 9.1.13
-@angular/bazel                       9.0.0, 9.1.13
-@angular/common                      9.0.0, 9.1.13
-@angular/compiler                    9.0.0, 9.1.13
-@angular/compiler-cli                9.0.0, 9.1.13
-@angular/core                        9.0.0, 9.1.13
-@angular/elements                    9.0.0, 9.1.13
-@angular/forms                       9.0.0, 9.1.13
-@angular/language-service            9.0.0, 9.1.13
-@angular/localize                    9.0.0, 9.1.13
-@angular/platform-browser            9.0.0, 9.1.13
-@angular/platform-browser-dynamic    9.0.0, 9.1.13
-@angular/platform-server             9.0.0, 9.1.13
-@angular/platform-webworker          9.0.0, 9.1.13
-@angular/platform-webworker-dynamic  9.0.0, 9.1.13
-@angular/router                      9.0.0, 9.1.13
-@angular/service-worker              9.0.0, 9.1.13
-@angular/upgrade                     9.0.0, 9.1.13
+Angular 9
+
+Releases 9.0.0, 9.1.13
+  @angular/animations
+  @angular/bazel
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/language-service
+  @angular/localize
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/platform-webworker
+  @angular/platform-webworker-dynamic
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
 ```
 
 </template>
@@ -306,23 +358,26 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_8>
 
 ```text
-@angular/animations                  8.0.0, 8.0.3, 8.2.14
-@angular/bazel                       8.0.0, 8.0.3, 8.2.14
-@angular/common                      8.0.0, 8.0.3, 8.2.14
-@angular/compiler                    8.0.0, 8.0.3, 8.2.14
-@angular/compiler-cli                8.0.0, 8.0.3, 8.2.14
-@angular/core                        8.0.0, 8.0.3, 8.2.14
-@angular/elements                    8.0.0, 8.0.3, 8.2.14
-@angular/forms                       8.0.0, 8.0.3, 8.2.14
-@angular/language-service            8.0.0, 8.0.3, 8.2.14
-@angular/platform-browser            8.0.0, 8.0.3, 8.2.14
-@angular/platform-browser-dynamic    8.0.0, 8.0.3, 8.2.14
-@angular/platform-server             8.0.0, 8.0.3, 8.2.14
-@angular/platform-webworker          8.0.0, 8.0.3, 8.2.14
-@angular/platform-webworker-dynamic  8.0.0, 8.0.3, 8.2.14
-@angular/router                      8.0.0, 8.0.3, 8.2.14
-@angular/service-worker              8.0.0, 8.0.3, 8.2.14
-@angular/upgrade                     8.0.0, 8.0.3, 8.2.14
+Angular 8
+
+Releases 8.0.0, 8.0.3, 8.2.14
+  @angular/animations
+  @angular/bazel
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/language-service
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/platform-webworker
+  @angular/platform-webworker-dynamic
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
 ```
 
 </template>
@@ -330,24 +385,27 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_7>
 
 ```text
-@angular/animations                  7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/bazel                       7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/common                      7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/compiler                    7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/compiler-cli                7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/core                        7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/elements                    7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/forms                       7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/http                        7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/language-service            7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/platform-browser            7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/platform-browser-dynamic    7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/platform-server             7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/platform-webworker          7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/platform-webworker-dynamic  7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/router                      7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/service-worker              7.2.0, 7.2.1, 7.2.11, 7.2.16
-@angular/upgrade                     7.2.0, 7.2.1, 7.2.11, 7.2.16
+Angular 7
+
+Releases 7.2.0, 7.2.1, 7.2.11, 7.2.16
+  @angular/animations
+  @angular/bazel
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/http
+  @angular/language-service
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/platform-webworker
+  @angular/platform-webworker-dynamic
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
 ```
 
 </template>
@@ -355,26 +413,31 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_6>
 
 ```text
-@angular/animations                  6.0.1, 6.0.5, 6.1.10
-@angular/bazel                       6.0.1, 6.0.5, 6.1.10
-@angular/cdk                         6.2.1
-@angular/common                      6.0.1, 6.0.5, 6.1.10
-@angular/compiler                    6.0.1, 6.0.5, 6.1.10
-@angular/compiler-cli                6.0.1, 6.0.5, 6.1.10
-@angular/core                        6.0.1, 6.0.5, 6.1.10
-@angular/elements                    6.0.1, 6.0.5, 6.1.10
-@angular/forms                       6.0.1, 6.0.5, 6.1.10
-@angular/http                        6.0.1, 6.0.5, 6.1.10
-@angular/language-service            6.0.1, 6.0.5, 6.1.10
-@angular/material                    6.2.1
-@angular/platform-browser            6.0.1, 6.0.5, 6.1.10
-@angular/platform-browser-dynamic    6.0.1, 6.0.5, 6.1.10
-@angular/platform-server             6.0.1, 6.0.5, 6.1.10
-@angular/platform-webworker          6.0.1, 6.0.5, 6.1.10
-@angular/platform-webworker-dynamic  6.0.1, 6.0.5, 6.1.10
-@angular/router                      6.0.1, 6.0.5, 6.1.10
-@angular/service-worker              6.0.1, 6.0.5, 6.1.10
-@angular/upgrade                     6.0.1, 6.0.5, 6.1.10
+Angular 6
+
+Releases 6.0.1, 6.0.5, 6.1.10
+  @angular/animations
+  @angular/bazel
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/elements
+  @angular/forms
+  @angular/http
+  @angular/language-service
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/platform-webworker
+  @angular/platform-webworker-dynamic
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
+
+Releases 6.2.1
+  @angular/cdk
+  @angular/material
 ```
 
 </template>
@@ -382,23 +445,26 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_5>
 
 ```text
-@angular/animations                  5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/bazel                       5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/common                      5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/compiler                    5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/compiler-cli                5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/core                        5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/forms                       5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/http                        5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/language-service            5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/platform-browser            5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/platform-browser-dynamic    5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/platform-server             5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/platform-webworker          5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/platform-webworker-dynamic  5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/router                      5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/service-worker              5.1.0, 5.1.2, 5.2.7, 5.2.11
-@angular/upgrade                     5.1.0, 5.1.2, 5.2.7, 5.2.11
+Angular 5
+
+Releases 5.1.0, 5.1.2, 5.2.7, 5.2.11
+  @angular/animations
+  @angular/bazel
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/forms
+  @angular/http
+  @angular/language-service
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/platform-webworker
+  @angular/platform-webworker-dynamic
+  @angular/router
+  @angular/service-worker
+  @angular/upgrade
 ```
 
 </template>
@@ -406,23 +472,30 @@ ELS for Angular covers Angular 4 through 20. Select a version to see the package
 <template #Angular_4>
 
 ```text
-@angular/animations                  4.1.3, 4.3.5, 4.4.7
-@angular/benchpress                  4.3.5
-@angular/common                      4.1.3, 4.3.5, 4.4.7
-@angular/compiler                    4.1.3, 4.3.5, 4.4.7
-@angular/compiler-cli                4.1.3, 4.3.5, 4.4.7
-@angular/core                        4.1.3, 4.3.5, 4.4.7
-@angular/forms                       4.1.3, 4.3.5, 4.4.7
-@angular/http                        4.1.3, 4.3.5, 4.4.7
-@angular/language-service            4.1.3, 4.3.5, 4.4.7
-@angular/platform-browser            4.1.3, 4.3.5, 4.4.7
-@angular/platform-browser-dynamic    4.1.3, 4.3.5, 4.4.7
-@angular/platform-server             4.1.3, 4.3.5, 4.4.7
-@angular/platform-webworker          4.1.3, 4.3.5, 4.4.7
-@angular/platform-webworker-dynamic  4.1.3, 4.3.5, 4.4.7
-@angular/router                      4.1.3, 4.3.5, 4.4.7
-@angular/tsc-wrapped                 4.4.7
-@angular/upgrade                     4.1.3, 4.3.5, 4.4.7
+Angular 4
+
+Releases 4.1.3, 4.3.5, 4.4.7
+  @angular/animations
+  @angular/common
+  @angular/compiler
+  @angular/compiler-cli
+  @angular/core
+  @angular/forms
+  @angular/http
+  @angular/language-service
+  @angular/platform-browser
+  @angular/platform-browser-dynamic
+  @angular/platform-server
+  @angular/platform-webworker
+  @angular/platform-webworker-dynamic
+  @angular/router
+  @angular/upgrade
+
+Releases 4.3.5
+  @angular/benchpress
+
+Releases 4.4.7
+  @angular/tsc-wrapped
 ```
 
 </template>
