@@ -6,6 +6,8 @@ Endless Lifecycle Support (ELS) for Angular from TuxCare provides security fixes
 
 ELS for Angular covers Angular 4 through 20. Select a version to see the releases TuxCare patches for it and the packages each release covers.
 
+<!-- els:angular-packages:start -->
+
 <TableTabs label="Choose Angular version: ">
 
 <template #Angular_20>
@@ -501,6 +503,8 @@ Releases 4.4.7
 </template>
 
 </TableTabs>
+
+<!-- els:angular-packages:end -->
 
 ## Installation
 
