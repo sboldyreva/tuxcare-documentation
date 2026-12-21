@@ -1478,6 +1478,110 @@ Follow the [TuxCare registry guide](https://sc.tuxcare.cloud/guide/registry) ins
 
 </ELSSteps>
 
+### Switch from HeroDevs
+
+Follow these steps if your application runs on HeroDevs Never-Ending Support (NES) for Angular and you want to move it to ELS for Angular without changing your Angular version.
+
+Both products deliver patches the same way: each `@angular/*` entry in `package.json` carries an alias to a patched build in a private registry. The switch is an edit of `.npmrc` and `package.json` followed by a fresh install — your application code and your Angular major version stay as they are.
+
+| Item | HeroDevs NES | ELS for Angular |
+| :-- | :-- | :-- |
+| Registry scope | `@neverendingsupport` | `@els-js` |
+| Registry URL | `https://registry.nes.herodevs.com/npm/pkg/` | `https://nexus.repo.tuxcare.com/repository/els_js/` |
+| Credential in `.npmrc` | `_authToken` | `_auth`, the Base64-encoded `username:password` pair |
+| Package name | `@neverendingsupport/angular-core` | `@els-js/angular-core` |
+| Patched version | `<Angular version>-angular-<NES release>` | `<Angular version>-tuxcare.N` |
+| `overrides` entry | `"@angular/core": { ".": "npm:@neverendingsupport/angular-core@…" }` | `"@angular/core": "npm:@els-js/angular-core@>=…"` |
+| Extra tooling | `@neverendingsupport/angular-tools` and a `postinstall` script on Angular 9 through 12 | None |
+
+Package names map one to one: replace the `@neverendingsupport/` scope with `@els-js/` and keep the rest of the name. `@neverendingsupport/angular-tools` has no counterpart — ELS for Angular needs no extra package and no `postinstall` step.
+
+<ELSSteps>
+
+1. **Find the Angular version you are on**
+
+   Read the NES alias in `package.json`, or list the resolved package:
+
+   ```text
+   npm ls @angular/core
+   ```
+
+   In a NES version string, the part before the first hyphen names the Angular release that the build patches. For example, `@neverendingsupport/angular-core@20.3.36-angular-20.3.37` patches Angular 20.3.36
+
+2. **Check that ELS covers that release**
+
+   [Supported Versions](#supported-versions) at the top of this page lists the Angular releases TuxCare patches and the packages each release covers. Find the release that matches the version from step 1, and note the packages your project uses
+
+   :::tip
+   If your release is not listed, contact [sales@tuxcare.com](mailto:sales@tuxcare.com) before you change anything in the project.
+   :::
+
+3. **Remove the HeroDevs configuration**
+
+   Delete the NES lines from `.npmrc`:
+
+   ```text
+   @neverendingsupport:registry=https://registry.nes.herodevs.com/npm/pkg/
+   //registry.nes.herodevs.com/npm/pkg/:_authToken=<NES_ACCESS_TOKEN>
+   ```
+
+   In `package.json`, delete every `npm:@neverendingsupport/…` alias from `dependencies` and `devDependencies`, and delete the matching entries from `overrides`. On Angular 9 through 12, also delete the `@neverendingsupport/angular-tools` dependency and the `"postinstall": "npx ngnes"` script
+
+   :::warning
+   An alias or an `overrides` entry left in place keeps installing the HeroDevs build. npm resolves an alias under the package it installs, so a forgotten entry is not reported as a missing patch — it silently keeps the project on the other provider.
+   :::
+
+   If you reach the NES registry through your own repository manager, remove its proxy repository and the routing rule for the `@neverendingsupport` scope
+
+4. **Configure the TuxCare registry**
+
+   Follow steps 1 and 2 of [Installation](#installation) above to add the `@els-js` scope and your TuxCare token to `.npmrc`
+
+5. **Add the TuxCare dependencies**
+
+   Follow step 3 of [Installation](#installation) above and use the tab for your Angular version. Add the aliases to both `dependencies` and `overrides`
+
+   :::tip
+   The `overrides` entry is a plain string in ELS for Angular, not the `{ ".": … }` object that NES uses.
+   :::
+
+6. **Rebuild the lockfile**
+
+   `package-lock.json` records the registry URL and the integrity hash of every installed package, so the HeroDevs entries stay in it until the file is rebuilt. Remove `node_modules` and the lockfile, clear the npm cache, and install:
+
+   ```text
+   rm -rf node_modules package-lock.json && npm cache clean --force
+   npm install
+   ```
+
+   Commit the new `package-lock.json` together with `package.json` and `.npmrc`
+
+7. **Update the CI configuration**
+
+   Replace the NES access token in your CI secrets with the TuxCare registry token, and write the TuxCare registry lines into `.npmrc` in place of the HeroDevs ones. npm expands `${TOKEN}` from the job environment, so the token stays out of the repository. Remove any job step that runs `npx ngnes`
+
+8. **Verify the switch**
+
+   List the dependencies and confirm that every Angular package resolves to an `@els-js` build:
+
+   ```text
+   npm list
+   ```
+
+   Confirm that nothing in the project still points at HeroDevs:
+
+   ```text
+   grep -rn "neverendingsupport\|nes.herodevs.com" .npmrc package.json package-lock.json
+   ```
+
+   Then build the application and run your test suite
+
+</ELSSteps>
+
+:::tip
+NES also publishes patched builds of packages outside `@angular/*`, such as ngx-translate, ng-packagr and angular-eslint. Check [ELS for Language Ecosystems](/els-for-libraries/) for the packages your project uses, and contact [sales@tuxcare.com](mailto:sales@tuxcare.com) about any that are not listed.
+:::
+
 ## What's Next?
 
 <WhatsNext hide-title>
