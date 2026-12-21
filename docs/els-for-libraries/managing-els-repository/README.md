@@ -256,13 +256,11 @@ A proxy only caches and serves the packages that builds have actually requested 
 
 ## Switching from Another Provider
 
-Another security-patch provider — HeroDevs, Chainguard or Seal Security, for example — serves its builds from a registry of its own, and your project reaches them through an alias, a pin to a version only that provider publishes, or a changed package coordinate. Nothing in ELS undoes that for you: remove the other provider's entries first, then install the TuxCare packages as the page of each library you use describes.
+If your project installs patched packages from another security-patch provider, such as HeroDevs, Chainguard or Seal Security, remove that provider's entries before you install the TuxCare packages. The tables below list what to remove in each ecosystem, and what replaces it. Then follow the installation steps on the page of the library you use.
 
 :::warning
 Remove every entry. A single alias or pin left behind keeps installing the other provider's build, and nothing reports it: the package resolves under its usual name, so neither the install nor a dependency scan shows that the project is still on the other provider.
 :::
-
-What to remove, and what replaces it:
 
 <TableTabs label="Choose the Ecosystem: " group="els-repository-switch" :labels="{ javascriptSwitch: 'JavaScript', javaSwitch: 'Java', pythonSwitch: 'Python' }">
 
