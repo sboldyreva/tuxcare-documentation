@@ -582,10 +582,6 @@ Releases 4.4.7
 Follow the [TuxCare registry guide](https://sc.tuxcare.cloud/guide/registry) instead. The steps below work only with an ELS token.
 :::
 
-:::tip Coming from another provider?
-If your project already installs patched Angular builds from another security-patch provider, read [Switching from Another Provider](/els-for-libraries/managing-els-repository/#switching-from-another-provider) first — it lists what to remove before you follow the steps below.
-:::
-
 <ELSPrerequisites>
 
 * **npm** version 9.6.3 or later  
@@ -593,6 +589,7 @@ If your project already installs patched Angular builds from another security-pa
   *Update npm:* `npm install -g npm@latest`
 * TuxCare registry token — contact [sales@tuxcare.com](mailto:sales@tuxcare.com)
 * To browse available artifacts, visit TuxCare [Nexus](https://nexus.repo.tuxcare.com/#browse/browse:els_js) and click Sign in in the top right corner. You may need to refresh the page after logging in.
+* Coming from another security-patch provider? Remove its entries from `.npmrc` and `package.json` first — see [Switching from Another Provider](/els-for-libraries/managing-els-repository/#switching-from-another-provider)
 
 </ELSPrerequisites>
 

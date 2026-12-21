@@ -256,43 +256,13 @@ A proxy only caches and serves the packages that builds have actually requested 
 
 ## Switching from Another Provider
 
-Projects often come to ELS from another security-patch provider — a vendor that ships its own patched or rebuilt copies of open-source packages, such as HeroDevs, Chainguard or Seal Security. Whatever the provider, the mechanism is the same, and so is the switch.
+Another security-patch provider — HeroDevs, Chainguard or Seal Security, for example — serves its builds from a registry of its own, and your project reaches them through an alias, a pin to a version only that provider publishes, or a changed package coordinate. Nothing in ELS undoes that for you: remove the other provider's entries first, then install the TuxCare packages as the page of each library you use describes.
 
-Such a provider serves its builds from a registry of its own, and your project reaches them in one of three ways: an alias that points a package name at the provider's package, a pin to a version only that provider publishes, or a changed package coordinate. Moving to ELS replaces the registry, the credential and those dependency entries with their TuxCare equivalents. Your application code and the upstream versions you run stay as they are.
+:::warning
+Remove every entry. A single alias or pin left behind keeps installing the other provider's build, and nothing reports it: the package resolves under its usual name, so neither the install nor a dependency scan shows that the project is still on the other provider.
+:::
 
-<ELSSteps>
-
-1. **Record what the other provider patches**
-
-   List each package you receive from the provider and the upstream version behind it. Providers build their version strings from the upstream version, so the upstream version is normally readable from the installed version string
-
-2. **Check that ELS covers those versions**
-
-   Open the page of each library and compare your versions with its Supported Versions list. If a package or a version is missing, contact [sales@tuxcare.com](mailto:sales@tuxcare.com) before you change anything in the project
-
-3. **Remove the other provider's configuration**
-
-   Delete its registry or repository entry and the credential that goes with it, every dependency entry that names it, and anything its builds required of your project — an override, an extra package, an install or build hook. The ecosystem tabs below say where each of these lives
-
-   :::warning
-   Remove every entry. A single alias or pin left behind keeps installing the other provider's build, and it reports no error: the package resolves under its usual name, so neither the install nor a dependency scan shows that the project is still on the other provider.
-   :::
-
-4. **Configure the TuxCare repository**
-
-   Follow the installation steps on the page of each library you use. They give the repository address, the credential line and the version to request
-
-5. **Refresh the dependencies**
-
-   Resolve the dependencies again from a clean state, so that the lockfile or the resolved dependency set stops pointing at the other provider's registry
-
-6. **Verify the switch**
-
-   Search the project for the provider's name and registry host, and confirm that no file still carries either. Then build the project and run your test suite
-
-</ELSSteps>
-
-Where each provider leaves its traces, and what replaces it:
+What to remove, and what replaces it:
 
 <TableTabs label="Choose the Ecosystem: " group="els-repository-switch" :labels="{ javascriptSwitch: 'JavaScript', javaSwitch: 'Java', pythonSwitch: 'Python' }">
 
